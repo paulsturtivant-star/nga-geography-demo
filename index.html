@@ -5,15 +5,18 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NGA GCSE Geography · Mock-up</title>
-<meta name="claude:search" content="A mock-up GCSE Geography revision site for the Eduqas Specification A course. Students browse themes and case studies, practise multiple-choice flashcards, answer practice exam questions with mark guidance, and rate topics red, amber or green. Purple and gold school-style layout with a sticky tab bar.">
+<meta name="claude:search" content="A mock-up GCSE Geography revision site for the Eduqas Specification A course. Students browse themes and case studies, practise multiple-choice flashcards, answer practice exam questions with mark guidance, and rate topics red, amber or green. Purple, grey and black branding with a map-pin logo and a sticky tab bar.">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#8357a3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
 <style>
-/* MOCK-UP for a sales demo. School colours are placeholders: change --brand and --accent once the school sends its palette. */
+/* NGA Geography branding: purple #8357a3, grey #acadb0 and near-black #191919, taken from the school's logos in brand/. */
 :root{color-scheme:light dark;
-  --brand:#4b2a7b;--accent:#e2a72e;
-  --bg:light-dark(#f7f6fb,#141020);--panel:light-dark(#fff,#1e1830);--ink:light-dark(#2a1c45,#efeaf8);--muted:light-dark(#5d5373,#b5abc9);
+  --brand:#8357a3;--accent:#acadb0;--logoink:#191919;
+  --bg:light-dark(#f6f6f7,#121214);--panel:light-dark(#fff,#1d1d21);--ink:light-dark(#191919,#f0eff3);--muted:light-dark(#55545c,#b3b2ba);
   --rule:light-dark(#e0dcea,#352c4d);--soft:light-dark(#f0edf7,#251e3a);
   --t1:light-dark(#1b7a6e,#4fd0bd);--t2:light-dark(#2f5bd3,#86a6ff);--t3:light-dark(#c4460f,#ff8a4c);
   --t4:light-dark(#0b7f9a,#4fc6e0);--t5:light-dark(#0f6fa8,#6cb8ef);--t6:light-dark(#8a3fb0,#d19bff);--t7:light-dark(#b0306a,#ff8fc0);--t8:light-dark(#3d8b2f,#8ad879);--fw:light-dark(#9a6a00,#f0c14b);
@@ -25,18 +28,18 @@ h1,h2,h3,h4,button,.tabs a,.cond{font-family:"Barlow Condensed","Arial Narrow",A
 h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}
 a{color:inherit}
 button,textarea,select{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 [hidden]{display:none!important}
-.demo{background:var(--accent);color:#2a1c45;text-align:center;font:600 15px/1.3 "Barlow Condensed",sans-serif;padding:6px 12px}
-.mast{background:var(--brand);color:#fff}
-.mastin{max-width:1180px;margin:0 auto;padding:22px max(4vw,14px) 18px;display:flex;align-items:center;gap:18px}
-.crest{flex:none;width:68px;height:68px;border-radius:50%;border:2px dashed rgba(255,255,255,.7);display:grid;place-items:center;text-align:center;font:600 12px/1.1 "Barlow Condensed",sans-serif;opacity:.9}
-.mast h1{font-size:clamp(28px,4.4vw,44px);letter-spacing:.01em}
-.mast p{margin:2px 0 0;font:500 clamp(16px,1.8vw,20px)/1.2 "Barlow Condensed",sans-serif;opacity:.88}
+.demo{background:var(--accent);color:#191919;text-align:center;font:600 15px/1.3 "Barlow Condensed",sans-serif;padding:6px 12px}
+.masthead{max-width:1180px;margin:0 auto;padding:clamp(12px,2.4vw,26px) max(4vw,14px) clamp(8px,1.4vw,14px);background:var(--panel);box-shadow:0 0 0 100vmax var(--panel);clip-path:inset(0 -100vmax)}
+.brand{display:flex;align-items:center;gap:20px;text-decoration:none;max-width:760px;margin:0 auto}
+.brand .pin{flex:none;height:min(118px,calc((100vw - 2*max(4vw,14px) - 20px)/6.15));width:auto}
+.brand .wm{display:block;flex:1;min-width:0;width:100%;height:auto}
+.masthead small{display:block;text-align:center;margin-top:8px;font-family:"Barlow Condensed",sans-serif;font-weight:500;font-size:clamp(15px,1.6vw,19px);color:var(--muted)}
 header.top{position:sticky;top:0;z-index:10;background:var(--panel);border-bottom:3px solid var(--brand)}
 nav.tabs{max-width:1180px;margin:0 auto;padding:0 max(4vw,14px);display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-nav.tabs a{font-size:18px;font-weight:600;text-decoration:none;color:var(--muted);padding:9px 11px 9px;border-bottom:4px solid transparent;white-space:nowrap}
-nav.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--accent)}
+nav.tabs a{font-size:18px;font-weight:600;text-decoration:none;color:var(--muted);padding:9px 11px 9px;border-bottom:4px solid transparent;white-space:nowrap;flex:none}
+nav.tabs a[aria-current=page]{color:var(--ink);border-bottom-color:var(--brand)}
 main{max-width:1180px;margin:0 auto;padding:0 max(4vw,14px) 80px}
 .band{padding:clamp(20px,3vw,38px) 0 6px}
 .kick{font:600 16px/1.2 "Barlow Condensed",sans-serif;color:var(--muted);margin:0 0 4px;text-transform:uppercase;letter-spacing:.06em}
@@ -129,7 +132,7 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .stime-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;align-items:end;height:74px;flex:1 1 220px;max-width:340px;margin-left:auto}
 .stime-week div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px}
 .stime-week i{display:block;width:100%;max-width:28px;border-radius:4px 4px 0 0;background:var(--brand);min-height:2px}
-.stime-week .now i{background:var(--accent)}
+.stime-week .now i{background:var(--ink)}
 .stime-week span{font-size:12.5px;color:var(--muted);line-height:1}
 .bdg{margin:0 0 22px;background:var(--panel);border:1px solid var(--rule);border-top:6px solid var(--accent);border-radius:8px;padding:14px 16px}
 .bdg-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
@@ -157,12 +160,12 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .bitem .bmini{height:5px;border-radius:3px;background:var(--rule);margin-top:4px;overflow:hidden}
 .bitem .bmini i{display:block;height:100%;background:var(--brand)}
 
-.bpop{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(30,20,48,.78);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);overflow:hidden;animation:bfade .3s ease both;padding:20px}
+.bpop{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(20,20,22,.82);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);overflow:hidden;animation:bfade .3s ease both;padding:20px}
 .bpop.out{animation:bfade .3s ease reverse both}
 .bpop-in{position:relative;text-align:center;color:#fff;max-width:340px;width:100%}
 .bpop-stage{position:relative;width:200px;height:240px;margin:0 auto}
 .bpop-rays{position:absolute;left:50%;top:44%;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;
-  background:repeating-conic-gradient(from 0deg,rgba(226,167,46,.32) 0 9deg,transparent 9deg 22.5deg);
+  background:repeating-conic-gradient(from 0deg,rgba(172,173,176,.32) 0 9deg,transparent 9deg 22.5deg);
   -webkit-mask:radial-gradient(circle,#000 20%,transparent 68%);mask:radial-gradient(circle,#000 20%,transparent 68%);animation:brays 9s linear infinite,bfade .6s .35s ease both}
 .bpop-ring{position:absolute;left:50%;top:44%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;border:5px solid var(--brand);opacity:0;animation:bring 1s .55s ease-out both}
 .bpop-pin{position:absolute;inset:0;animation:bdrop .85s cubic-bezier(.2,1.5,.45,1) both}
@@ -171,7 +174,7 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .bpop-k{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-size:17px;margin:6px 0 0;animation:bup .5s .7s ease both}
 .bpop-in h2{font-size:38px;color:#fff;animation:bup .5s .8s ease both}
 .bpop-in p{margin:6px 0 0;font-size:16px;color:#e6def3;animation:bup .5s .9s ease both}
-.bpop-in .btn{margin-top:16px;animation:bup .5s 1s ease both;background:var(--accent);color:#2a1c45;border-color:var(--accent)}
+.bpop-in .btn{margin-top:16px;animation:bup .5s 1s ease both;background:var(--brand);color:#fff;border-color:var(--brand)}
 .bconf{position:absolute;left:50%;top:44%;width:10px;height:14px;border-radius:2px;opacity:0;animation:bconf 1.6s var(--d) cubic-bezier(.15,.6,.35,1) both}
 @keyframes bfade{from{opacity:0}to{opacity:1}}
 @keyframes bdrop{0%{transform:translateY(-80vh) scale(.4) rotate(-25deg)}70%{transform:translateY(0) scale(1.08) rotate(4deg)}100%{transform:none}}
@@ -187,15 +190,13 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .small{font-size:14px;color:var(--muted)}
 .hub{display:grid;gap:0;margin-top:18px}
 footer{max-width:1180px;margin:0 auto;padding:20px max(4vw,14px) 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
-@media(max-width:640px){.crest{width:52px;height:52px;font-size:10px}.marks{float:none;display:inline-block;margin:0 0 6px}}
+@media(max-width:640px){.marks{float:none;display:inline-block;margin:0 0 6px}}
 </style>
 </head>
 <body>
 <div class="demo">Mock-up for discussion · case studies and flashcards are sample content</div>
-<div class="mast"><div class="mastin">
-  <div class="crest" aria-hidden="true">School<br>crest</div>
-  <div><h1>Nottingham Girls Academy</h1><p>GCSE Geography revision · Eduqas Specification A</p></div>
-</div></div>
+<div class="masthead"><a class="brand" href="#home" aria-label="NGA Geography: home"><img class="pin" src="brand/pin.png" alt="" width="334" height="360"><img class="wm" src="brand/wordmark.png" alt="NGA Geography" width="1600" height="307"></a>
+  <small>Nottingham Girls Academy · GCSE Geography revision · Eduqas Specification A</small></div>
 <header class="top"><nav class="tabs" aria-label="Sections">
   <a href="#home">Home</a><a href="#cases">Case studies</a><a href="#cards">Flashcards</a><a href="#exam">Exam practice</a><a href="#rag">My checklist</a><a href="#fieldwork">Fieldwork</a>
 </nav></header>
@@ -435,12 +436,12 @@ const BADGES=[];BGROUPS.forEach(([g,stat,ic,steps,unit])=>steps.forEach(([n,name
 let bEarned=store.get("badges",null);
 function bPin(b,big){const[hi,lo]=BTIER[b.tier],u="bg"+b.id+(big?"L":"");
  return `<svg viewBox="0 0 100 124" aria-hidden="true"><defs><linearGradient id="${u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${hi}"/><stop offset="1" stop-color="${lo}"/></linearGradient><clipPath id="${u}c"><path d="M50 3C24 3 5 22 5 47c0 31 45 74 45 74s45-43 45-74C95 22 76 3 50 3z"/></clipPath></defs>
- <path d="M50 3C24 3 5 22 5 47c0 31 45 74 45 74s45-43 45-74C95 22 76 3 50 3z" fill="url(#${u})" stroke="#4b2a7b" stroke-width="3"/><circle cx="50" cy="46" r="30" fill="#fff" stroke="${lo}" stroke-width="3"/>
+ <path d="M50 3C24 3 5 22 5 47c0 31 45 74 45 74s45-43 45-74C95 22 76 3 50 3z" fill="url(#${u})" stroke="#191919" stroke-width="4"/><circle cx="50" cy="46" r="30" fill="#fff" stroke="${lo}" stroke-width="3"/>
  <text x="50" y="47" text-anchor="middle" dominant-baseline="central" font-size="30">${b.ic}</text>${big?`<g clip-path="url(#${u}c)"><rect class="shine" x="-60" y="-20" width="26" height="170" fill="#fff" opacity=".55" transform="rotate(20 50 60)"/></g>`:""}</svg>`}
 const bQ=[];let bShowing=false;
 function bCelebrate(b){bQ.push(b);if(!bShowing)bNext()}
 function bNext(){const b=bQ.shift();if(!b){bShowing=false;return}bShowing=true;
- const cols=["#e2a72e","#4b2a7b","#d9c6ff","#ffd866","#ffffff"];
+ const cols=["#8357a3","#acadb0","#d9c6ff","#ffffff","#b48ad6"];
  const conf=Array.from({length:44},(_,i)=>{const a=Math.random()*Math.PI*2,d=140+Math.random()*260;return `<i class="bconf" style="--x:${(Math.cos(a)*d).toFixed(0)}px;--y:${(Math.sin(a)*d-60).toFixed(0)}px;--r:${(Math.random()*720-360).toFixed(0)}deg;--d:${(.55+Math.random()*.25).toFixed(2)}s;background:${cols[i%cols.length]};${i%3?"":"border-radius:50%;width:9px;height:9px;"}"></i>`}).join("");
  const el=document.createElement("div");el.className="bpop";el.setAttribute("role","dialog");el.setAttribute("aria-modal","true");el.setAttribute("aria-label","Badge earned: "+b.name);
  el.innerHTML=`<div class="bpop-in"><div class="bpop-stage"><div class="bpop-rays"></div><div class="bpop-ring"></div>${conf}<div class="bpop-pin">${bPin(b,true)}</div></div><p class="bpop-k">${BTIER[b.tier][2]} badge earned!</p><h2>${esc(b.name)}</h2><p>${esc(b.desc)}</p><button class="btn" type="button">${bQ.length?"Next badge →":"Nice one!"}</button></div>`;
