@@ -98,6 +98,18 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .lv b{color:var(--ink)}
 .fig{background:var(--soft);border-radius:8px;padding:10px;margin:0 0 10px}
 .fig figcaption{font:600 15px/1.2 "Barlow Condensed",sans-serif;color:var(--muted);margin-bottom:6px}
+.qhead{all:unset;display:block;cursor:pointer;width:100%}
+.qhead .stem{margin:6px 0 0;font-size:17px}
+.qbody{margin-top:12px;border-top:1px dashed var(--rule);padding-top:12px}
+.figbtn{all:unset;cursor:zoom-in;display:block}
+.fig img{display:block;width:100%;max-width:720px;height:auto;border-radius:6px;background:#fff}
+.opt.picked{border-color:var(--brand);background:color-mix(in srgb,var(--brand) 12%,var(--panel))}
+.btn[disabled]{opacity:.45;cursor:default}
+.ind{margin:0;padding-left:20px;font-size:15.5px}.ind li{margin:3px 0}
+.ms select{font-size:16px;padding:6px 8px;border-radius:8px;border:1px solid var(--rule);background:var(--bg)}
+#lb{position:fixed;inset:0;z-index:90;background:rgba(20,12,34,.88);display:flex;flex-direction:column;align-items:flex-end;padding:12px;gap:8px}
+#lb .lbin{flex:1;width:100%;overflow:auto;display:flex;justify-content:center}
+#lb img{max-width:none;width:min(100%,1100px);height:auto;align-self:flex-start;background:#fff;border-radius:6px}
 /* RAG */
 .ragth{margin-top:20px}
 .ragth h3{font-size:24px;color:var(--c)}
@@ -179,7 +191,7 @@ footer{max-width:1180px;margin:0 auto;padding:20px max(4vw,14px) 40px;color:var(
 </style>
 </head>
 <body>
-<div class="demo">Mock-up for discussion · sample content written for this demo, not final</div>
+<div class="demo">Mock-up for discussion · case studies and flashcards are sample content</div>
 <div class="mast"><div class="mastin">
   <div class="crest" aria-hidden="true">School<br>crest</div>
   <div><h1>Nottingham Girls Academy</h1><p>GCSE Geography revision · Eduqas Specification A</p></div>
@@ -188,7 +200,7 @@ footer{max-width:1180px;margin:0 auto;padding:20px max(4vw,14px) 40px;color:var(
   <a href="#home">Home</a><a href="#cases">Case studies</a><a href="#cards">Flashcards</a><a href="#exam">Exam practice</a><a href="#rag">My checklist</a><a href="#fieldwork">Fieldwork</a>
 </nav></header>
 <main id="app"></main>
-<footer>Mock-up prepared for Nottingham Girls Academy. Progress is saved only on this device. Exam questions shown here are practice questions written for the demo; the finished site would use Eduqas past papers and mark schemes supplied by the department.</footer>
+<footer>Mock-up prepared for Nottingham Girls Academy. Progress is saved only on this device. Past questions are from Eduqas GCSE Geography A papers supplied by the department.</footer>
 
 <script>
 const $=(s,r=document)=>r.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -274,25 +286,11 @@ const FC=[
 ];
 const DECKS=[["all","All cards"],["nottingham","Nottingham"],["rio","Rio de Janeiro"],["nigeria","Nigeria"],["themes","Key ideas"]];
 
-/* ---------- Practice exam questions (written for the demo) ---------- */
-const QS=[
- {th:"t2",m:4,stem:"Describe how Nottingham's economy has changed since the 1950s.",pts:["Decline of manufacturing such as lace, textiles, bicycles and tobacco","Named example, e.g. Players factory closed 2016 or Raleigh moving production","Growth of services, retail and health care","Universities and students as major employers"],lv:"1 mark per valid point, or 2 for a developed point with a named Nottingham example."},
- {th:"t2",m:6,stem:"Explain why a city in an emerging country has grown rapidly. Use a city you have studied.",pts:["Push factors from rural areas, e.g. drought or few jobs in north-east Brazil","Pull factors to Rio: jobs, services, perceived better quality of life","Natural increase from a young migrant population","Specific Rio detail, e.g. port, tourism, industry","Explanation links cause to growth (not just a list)"],lv:"<b>Level 3 (5–6):</b> clear explanation with accurate Rio detail. <b>Level 2 (3–4):</b> some explanation, some detail. <b>Level 1 (1–2):</b> basic points, little place detail."},
- {th:"t2",m:8,stem:"'Schemes to improve favelas have been successful.' To what extent do you agree? Use a city you have studied.",pts:["Favela-Bairro: water, sewers, roads improved quality of life","UPPs reduced gang control in some areas, but trust and violence remain issues","Self-help schemes are cheap and give residents ownership","Many favelas still lack services; some residents moved for Olympic projects","A clear judgement on 'to what extent', supported by evidence"],lv:"<b>Level 3 (6–8):</b> balanced argument, detailed evidence, a supported conclusion. <b>Level 2 (3–5):</b> some evaluation, partly supported. <b>Level 1 (1–2):</b> one-sided or general."},
- {th:"t6",m:6,stem:"Explain the advantages and disadvantages of TNCs operating in a developing country you have studied.",pts:["Advantages: jobs, wages, skills and training (e.g. Shell, Unilever in Nigeria)","Tax income for the government, infrastructure built","Disadvantages: profits leave the country","Environmental damage, e.g. oil spills in the Niger Delta at Bodo","Unequal benefits: local communities may gain little"],lv:"<b>Level 3 (5–6):</b> both sides explained with Nigeria detail. <b>Level 2 (3–4):</b> both sides, limited detail, or one side well done. <b>Level 1 (1–2):</b> simple points."},
- {th:"t7",m:4,stem:"Study Figure 1. Describe the changes in Nigeria's population between 1960 and 2020.",fig:"nigeria",pts:["Overall large increase","Uses figures: about 45 million in 1960 to over 200 million in 2020","Rate of increase gets faster after 1980","Uses data to support each statement"],lv:"1 mark per valid point; credit use of data from the figure."},
- {th:"t3",m:4,stem:"Explain how a hotspot can create a volcano away from a plate margin.",pts:["A plume of hot magma rises from deep in the mantle","Magma melts through the crust above the plume","The plate moves but the hotspot stays still, so a chain of volcanoes forms","Named example, e.g. Hawaii"],lv:"1 mark per point, or 2 for a developed explanation."}
-];
-const FIGS={
- nigeria:()=>{const d=[[1960,45],[1970,56],[1980,73],[1990,95],[2000,122],[2010,160],[2020,208]];const W=520,H=230,L=46,B=200,T=14,x=y=>L+(y-1960)/60*(W-L-16),y=v=>B-(v/225)*(B-T);
-   return `<figure class="fig"><figcaption>Figure 1: Population of Nigeria, 1960–2020 (millions, approximate)</figcaption><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Line graph rising from about 45 million in 1960 to about 208 million in 2020">
-   ${[0,50,100,150,200].map(v=>`<line x1="${L}" x2="${W-10}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".15"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor">${v}</text>`).join("")}
-   ${d.map(p=>`<text x="${x(p[0])}" y="${B+18}" text-anchor="middle" font-size="12" fill="currentColor">${p[0]}</text>`).join("")}
-   <polyline fill="none" stroke="var(--t7)" stroke-width="3" points="${d.map(p=>x(p[0])+","+y(p[1])).join(" ")}"/>${d.map(p=>`<circle cx="${x(p[0])}" cy="${y(p[1])}" r="4" fill="var(--t7)"/>`).join("")}</svg></figure>`}
-};
-
+/* ---------- Past questions: loaded from questions.json (Eduqas papers supplied by the department) ---------- */
+let QS=[];
+const CNAME={1:"Component 1",2:"Component 2",3:"Component 3"};
 /* ---------- state ---------- */
-let rag=store.get("rag",{}), fcS=store.get("fc",{}), qS=store.get("q",{});
+let rag=store.get("rag",{}), fcS=store.get("fc",{}), qS=store.get("q2",{});
 function ragCount(t){const it=THEMES[t].rag;let r=0,a=0,g=0;it.forEach((_,i)=>{const v=rag[t+"|"+i];if(v=="r")r++;else if(v=="a")a++;else if(v=="g")g++;});return{r,a,g,n:it.length}}
 function meter(c){const p=x=>(100*x/c.n)+"%";return `<div class="meter"><i style="width:${p(c.g)};background:var(--g)"></i><i style="width:${p(c.a)};background:var(--a)"></i><i style="width:${p(c.r)};background:var(--r)"></i></div><div class="mt">${c.g} green · ${c.a} amber · ${c.r} red${c.n-c.r-c.a-c.g?` · ${c.n-c.r-c.a-c.g} to rate`:""}</div>`}
 
@@ -308,7 +306,7 @@ function theme(t){const T=THEMES[t];const cs=(T.cs||[]);const qn=QS.filter(q=>q.
  <div class="grid">${cs.map(k=>`<a class="card cs" href="#cs-${k}" style="--c:var(${T.c})"><div class="row">${PIN}<span class="tag">Case study</span></div><h3>${CASES[k].name}</h3><p>${CASES[k].sub}</p></a>`).join("")}
  <a class="card" href="#rag" style="--c:var(${T.c})"><span class="tag">My checklist</span><h3>How confident are you?</h3><p>Rate each part of the theme red, amber or green.</p>${meter(ragCount(t))}</a>
  <a class="card" href="#cards" style="--c:var(${T.c})"><span class="tag">Flashcards</span><h3>Quick-fire recall</h3><p>Multiple-choice cards that come back more often when you get them wrong.</p></a>
- <a class="card" href="#exam" style="--c:var(${T.c})"><span class="tag">Exam practice</span><h3>Practice questions</h3><p>${qn?qn+" practice question"+(qn>1?"s":"")+" with mark guidance.":"Coming soon: Eduqas past questions for this theme."}</p></a></div>
+ <a class="card" href="#exam" onclick="qComp='all';qFilter='${t}'" style="--c:var(${T.c})"><span class="tag">Exam practice</span><h3>Past questions</h3><p>${qn?qn+" Eduqas past question"+(qn>1?"s":"")+" with the mark scheme.":"Coming soon: Eduqas past questions for this theme."}</p></a></div>
  ${t=="fw"?`<div class="note">Fieldwork content depends on where the school takes students. Send the two enquiry locations and titles and this page will hold the method, data and write-up guidance for each.</div>`:""}</section>`}
 
 function caseView(k){const C=CASES[k];
@@ -340,21 +338,50 @@ function cards(){if(fs.cur===null||(fs.deck!="all"&&FC[fs.cur][0]!=fs.deck))next
 function choose(i){if(fs.picked!==null)return;fs.picked=i;const c=FC[fs.cur];fcS[fs.cur]=fs.opts[i]==c[2]?Math.min((fcS[fs.cur]||0)+1,5):0;store.set("fc",fcS);fcN++;store.set("fcn",fcN);badgeCheck();render()}
 
 /* exam practice */
-let qFilter="all";
-function exam(){const list=QS.map((q,i)=>({q,i})).filter(x=>qFilter=="all"||x.q.th==qFilter);
- return `<section class="band"><p class="kick">Exam practice</p><h2 class="big">Practice questions</h2><p class="lede">Write your answer, then open the mark guidance and tick off what you included. Your answers save on this device.</p>
- <div class="row" style="margin-top:14px"><button class="chip" aria-pressed="${qFilter=="all"}" onclick="qFilter='all';render()">All</button>${[...new Set(QS.map(q=>q.th))].map(t=>`<button class="chip" aria-pressed="${qFilter==t}" onclick="qFilter='${t}';render()">${THEMES[t].n}: ${THEMES[t].name}</button>`).join("")}</div>
- <ol class="qlist">${list.map(({q,i})=>{const s=qS[i]||{};const ticks=(s.t||[]).filter(Boolean).length;return `<li class="qitem" style="--c:var(${THEMES[q.th].c})">
-  <span class="marks">${q.m} marks</span><span class="tag cond" style="color:var(${THEMES[q.th].c});font-weight:600">${THEMES[q.th].n} · ${THEMES[q.th].name}</span>
-  <p class="stem">${q.stem}</p>${q.fig?FIGS[q.fig]():""}
-  <textarea aria-label="Your answer" placeholder="Write your answer here…" oninput="qSave(${i},this.value)" onchange="badgeCheck()">${esc(s.a||"")}</textarea>
-  <div class="row" style="margin-top:8px"><button class="btn sm ghost" onclick="toggleMS(${i})">${s.open?"Hide":"Show"} mark guidance</button>${ticks?`<span class="mt">You ticked ${ticks} of ${q.pts.length} points</span>`:""}</div>
-  ${s.open?`<div class="ms"><h4>Indicative content: tick what you included</h4>${q.pts.map((p,j)=>`<label><input type="checkbox" ${(s.t||[])[j]?"checked":""} onchange="tick(${i},${j},this.checked)"> <span>${p}</span></label>`).join("")}<h4>How it's marked</h4><p class="lv">${q.lv}</p></div>`:""}
- </li>`}).join("")}</ol>
- <div class="note">These are practice questions written for this mock-up. The finished site would hold real Eduqas past questions with their mark schemes and inserts, as the A-level site does for AQA.</div></section>`}
-function qSave(i,v){qS[i]=qS[i]||{};qS[i].a=v;store.set("q",qS)}
-function toggleMS(i){qS[i]=qS[i]||{};qS[i].open=!qS[i].open;store.set("q",qS);render()}
-function tick(i,j,v){qS[i].t=qS[i].t||[];qS[i].t[j]=v;store.set("q",qS);badgeCheck();render()}
+let qFilter="all", qComp="all", qOpen=null;
+function qList(){return QS.filter(q=>(qComp=="all"||q.c==qComp)&&(qFilter=="all"||q.th==qFilter))}
+function qStatus(q){const s=qS[q.id]||{};if(s.self!==undefined)return `Self-marked ${s.self}/${q.m}`;if(s.chk)return s.ok?"Correct":"Tried";if((s.a||"").trim())return "Draft saved";return ""}
+function exam(){
+ if(!QS.length)return `<section class="band"><p class="kick">Exam practice</p><h2 class="big">Past questions</h2><p class="lede">Loading questions…</p></section>`;
+ const comps=[...new Set(QS.map(q=>q.c))], ths=[...new Set(QS.filter(q=>qComp=="all"||q.c==qComp).map(q=>q.th))];
+ const list=qList();
+ return `<section class="band"><p class="kick">Exam practice</p><h2 class="big">Past questions</h2><p class="lede">Real Eduqas questions with the mark scheme. Write your answer, then open the mark scheme and give yourself a mark. Everything saves on this device.</p>
+ <div class="row" style="margin-top:14px"><button class="chip" aria-pressed="${qComp=="all"}" onclick="qComp='all';qFilter='all';render()">All papers</button>${comps.map(c=>`<button class="chip" aria-pressed="${qComp==c}" onclick="qComp=${c};qFilter='all';render()">${CNAME[c]}</button>`).join("")}</div>
+ <div class="row" style="margin-top:8px"><button class="chip" aria-pressed="${qFilter=="all"}" onclick="qFilter='all';render()">All themes</button>${ths.map(t=>`<button class="chip" aria-pressed="${qFilter==t}" onclick="qFilter='${t}';render()">${THEMES[t].n.replace("Option · ","")}: ${THEMES[t].name}</button>`).join("")}</div>
+ <p class="mt" style="margin-top:10px">${list.length} question${list.length==1?"":"s"} · ${list.reduce((a,q)=>a+q.m,0)} marks</p>
+ <ol class="qlist">${list.map(q=>{const T=THEMES[q.th],st=qStatus(q),open=qOpen==q.id;return `<li class="qitem" id="q-${q.id}" style="--c:var(${T.c})">
+  <button class="qhead" aria-expanded="${open}" onclick="qOpen=qOpen=='${q.id}'?null:'${q.id}';render();document.getElementById('q-${q.id}').scrollIntoView({block:'nearest'})">
+   <span class="marks">${q.m} mark${q.m>1?"s":""}</span><span class="tag cond" style="color:var(${T.c});font-weight:600">${q.year} · ${CNAME[q.c]} · Q${esc(q.num)}${st?` · <span style="color:var(--muted)">${st}</span>`:""}</span>
+   <span class="stem" style="display:block">${esc(q.text)}</span></button>
+  ${open?qBody(q):""}</li>`}).join("")}</ol>
+ <div class="note">Questions from the Eduqas GCSE Geography A summer 2025 papers, with the published mark schemes summarised. More years will be added as the department supplies them.</div></section>`}
+function qBody(q){const s=qS[q.id]||{};let h="";
+ if(q.stem)h+=`<p class="lv" style="font-size:16px;color:var(--ink);background:var(--soft);border-radius:8px;padding:10px 12px">${esc(q.stem)}</p>`;
+ if(q.figs.length)h+=q.figs.map(([f,c])=>`<figure class="fig"><figcaption>${esc(c)} · tap to enlarge</figcaption><button class="figbtn" onclick="openLB('fig/${f}','${esc(c).replace(/'/g,"&#39;")}')" aria-label="Enlarge ${esc(c)}"><img src="fig/${f}" alt="${esc(c)}" loading="lazy"></button></figure>`).join("");
+ if(q.type=="tick"){const n=q.ans.length,pick=s.pick||[];
+  h+=`<p class="mt">Choose ${n==1?"one":n==2?"two":"three"}.</p><div class="opts">${q.opts.map((o,i)=>{let cl="";if(s.chk){if(q.ans.includes(i))cl="right";else if(pick.includes(i))cl="wrong"}else if(pick.includes(i))cl="picked";return `<button class="opt ${cl}" ${s.chk?"disabled":""} onclick="qPick('${q.id}',${i})">${esc(o)}</button>`}).join("")}</div>
+  <div class="row" style="margin-top:10px">${s.chk?`<b class="cond" style="font-size:20px;color:var(${s.ok?"--g":"--r"})">${s.ok?"Correct":"Not quite: the right answer"+(n>1?"s are":" is")+" shown in green"}</b><button class="btn sm ghost" onclick="qReset('${q.id}')">Try again</button>`:`<button class="btn sm" ${pick.length==n?"":"disabled"} onclick="qCheck('${q.id}')">Check</button>`}</div>`;
+  return `<div class="qbody">${h}</div>`}
+ h+=`<textarea id="ta-${q.id}" aria-label="Your answer" placeholder="Write your answer here…" oninput="qSave('${q.id}',this.value)" onchange="badgeCheck()">${esc(s.a||"")}</textarea>
+ <div class="row" style="margin-top:8px"><button class="btn sm ghost" onclick="qMS('${q.id}')">${s.open?"Hide":"Show"} the mark scheme</button></div>`;
+ if(s.open){h+=`<div class="ms">`;
+  if(q.ms)h+=`<h4>How it's marked</h4><p class="lv">${esc(q.ms)}</p>`;
+  h+=`<h4>${q.type=="levels"?"Indicative content":"Answers that get credit"}</h4><ul class="ind">${q.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`;
+  if(q.lv)h+=`<h4>Levels</h4>${q.lv.map(l=>`<p class="lv"><b>Band ${l[0]} (${l[1]} marks):</b> ${esc(l[2])}</p>`).join("")}`;
+  if(q.note)h+=`<p class="lv"><b>Note:</b> ${esc(q.note)}</p>`;
+  h+=`<div class="row" style="margin-top:10px"><label for="sm-${q.id}" class="cond" style="font-weight:600;font-size:18px">My mark</label><select id="sm-${q.id}" onchange="qSelf('${q.id}',this.value)"><option value="">Choose…</option>${Array.from({length:q.m+1},(_,i)=>`<option value="${i}" ${s.self===i?"selected":""}>${i} / ${q.m}</option>`).join("")}</select></div></div>`}
+ return `<div class="qbody">${h}</div>`}
+function qGet(id){return qS[id]=qS[id]||{}}
+function qSave(id,v){qGet(id).a=v;store.set("q2",qS)}
+function qMS(id){const s=qGet(id);s.open=!s.open;store.set("q2",qS);keep(render)}
+function qSelf(id,v){const s=qGet(id);if(v==="")delete s.self;else s.self=+v;store.set("q2",qS);badgeCheck();keep(render)}
+function qPick(id,i){const q=QS.find(x=>x.id==id),s=qGet(id);let p=s.pick||[];if(p.includes(i))p=p.filter(x=>x!=i);else{p=[...p,i];if(p.length>q.ans.length)p.shift()}s.pick=p;store.set("q2",qS);keep(render)}
+function qCheck(id){const q=QS.find(x=>x.id==id),s=qGet(id);s.chk=true;s.ok=s.pick.length==q.ans.length&&q.ans.every(a=>s.pick.includes(a));store.set("q2",qS);badgeCheck();keep(render)}
+function qReset(id){const s=qGet(id);delete s.chk;delete s.pick;store.set("q2",qS);keep(render)}
+function keep(f){const y=scrollY;f();scrollTo(0,y)}
+/* lightbox for figures */
+function openLB(src,alt){let lb=document.getElementById("lb");if(!lb){lb=document.createElement("div");lb.id="lb";lb.setAttribute("role","dialog");lb.setAttribute("aria-modal","true");lb.innerHTML=`<button id="lbx" class="btn" aria-label="Close">Close ✕</button><div class="lbin"><img alt=""></div>`;document.body.appendChild(lb);lb.addEventListener("click",e=>{if(e.target.id!="lbimg")lb.hidden=true});addEventListener("keydown",e=>{if(e.key=="Escape")lb.hidden=true})}
+ const im=lb.querySelector("img");im.id="lbimg";im.src=src;im.alt=alt;lb.hidden=false;lb.querySelector("#lbx").focus()}
 
 /* RAG checklist */
 function ragView(){return `<section class="band"><p class="kick">My checklist</p><h2 class="big">Red, amber, green</h2><p class="lede">Rate how confident you feel about each part of the course. Your teacher can't see this; it's just for you.</p>
@@ -390,7 +417,7 @@ function renderStudyTime(){const box=$("#studytime");if(!box)return;
 /* ---------- badges: earned on this device ---------- */
 const BTIER={1:["#e3a566","#a7652b","Bronze"],2:["#e4ecf3","#8fa3b6","Silver"],3:["#ffd866","#d49a12","Gold"],4:["#d9c6ff","#7b4fc4","Legend"]};
 let fcN=store.get("fcn",0);
-function qDone(){return Object.values(qS).filter(x=>x&&(((x.a||"").trim().length>=20)||(x.t||[]).some(Boolean))).length}
+function qDone(){return Object.values(qS).filter(x=>x&&(x.self!==undefined||x.chk||((x.a||"").trim().length>=20))).length}
 function bStats(){const st={q:qDone(),f:fcN,s:Object.values(fcS).filter(v=>v>=3).length,r:Object.values(rag).filter(Boolean).length,t:Math.floor(stTime.s/60),d:bStreak(store.get("days",[])),rt:0,rg:0};
  Object.keys(THEMES).forEach(t=>{const c=ragCount(t);if(c.r+c.a+c.g===c.n)st.rt++;if(c.g===c.n)st.rg++});return st}
 function bStreak(days){let best=0,run=0,prev=null;[...days].sort().forEach(d=>{const t=Date.parse(d);run=(prev!==null&&t-prev===864e5)?run+1:1;prev=t;best=Math.max(best,run)});return best}
@@ -449,6 +476,7 @@ function render(){const h=(location.hash||"#home").slice(1);let html,tab=h;
  else html=({cases,cards,exam,rag:ragView,fieldwork:()=>theme("fw")}[h]||home)();
  $("#app").innerHTML=html;renderStudyTime();renderBadges();document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.getAttribute("href")=="#"+tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")})}
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});badgeCheck(true);render();
+fetch("questions.json").then(r=>r.json()).then(d=>{QS=d;render()}).catch(()=>{});
 </script>
 </body>
 </html>

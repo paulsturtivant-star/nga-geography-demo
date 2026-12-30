@@ -1,0 +1,2658 @@
+[
+{
+"id": "e25-c1-1ai",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(a)(i)",
+"m": 3,
+"type": "short",
+"text": "Describe the distribution of chalk landscapes in England.",
+"stem": "",
+"figs": [
+[
+"e25c1_1_1.jpg",
+"Map 1.1: The distribution of chalk landscapes in England"
+]
+],
+"pts": [
+"East (1)",
+"South-east / south (1)",
+"Most in the south / south-east (1)",
+"On the east coast (1) or south coast (1)",
+"None in a named area of England (1)"
+],
+"ms": "1 mark for each of three valid points.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1aii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(a)(ii)",
+"m": 1,
+"type": "short",
+"text": "Geology is one factor that makes UK landscapes distinctive. Name one other factor.",
+"stem": "",
+"figs": [],
+"pts": [
+"Relief, landforms, a specific process such as erosion, land use, culture, vegetation or wildlife (1)"
+],
+"ms": "1 mark for one valid factor.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1aiii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(a)(iii)",
+"m": 3,
+"type": "short",
+"text": "Name a distinctive landscape you have studied. Describe one strategy that has been used to manage visitors in this location.",
+"stem": "",
+"figs": [],
+"pts": [
+"Monitoring footpath erosion (1)",
+"Repairing footpaths (1)",
+"Better signs and information (1)",
+"Improving or restricting access (1)",
+"Traffic improvements (1), litter bins (1)"
+],
+"ms": "1 mark for the strategy and 2 for describing it. Maximum 2 if the landscape isn't named. Describe one strategy only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1bi",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(b)(i)",
+"m": 1,
+"type": "tick",
+"text": "Study Photograph 1.2. Identify the small-scale feature at A.",
+"stem": "",
+"figs": [
+[
+"e25c1_1_2.jpg",
+"Photograph 1.2: A chalk cliff in East Sussex"
+]
+],
+"pts": [
+"Bedding plane"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": [
+"Slip-off slope",
+"Rock pool",
+"Bedding plane"
+],
+"ans": [
+2
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1bii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(b)(ii)",
+"m": 3,
+"type": "short",
+"text": "Complete the paragraph by choosing the correct terms: attrition, abrasion, wave-cut notch, slump, hydraulic action, spit, rock fall, rock pool, slip-off slope.",
+"stem": "Waves use pebbles from the beach to erode the foot of the cliff through the process of ______. Repeated wave action can result in the formation of a ______. Overhanging rocks can collapse suddenly to the beach below in a ______.",
+"figs": [
+[
+"e25c1_1_2.jpg",
+"Photograph 1.2: A chalk cliff in East Sussex"
+]
+],
+"pts": [
+"Abrasion (1)",
+"Wave-cut notch (1)",
+"Rock fall (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1biii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(b)(iii)",
+"m": 4,
+"type": "short",
+"text": "Erosion at the foot of cliffs can also trigger landslides. Give two other reasons why landslides occur along some coastlines of the UK.",
+"stem": "",
+"figs": [],
+"pts": [
+"Loosely compacted, unconsolidated or soft rocks (1)",
+"Heavy rain (1) adds mass to the cliff (1) so it collapses under its own weight (1)",
+"Permeable rocks over impermeable rocks (1): sands become saturated (1) and slide over clay (1)",
+"Human interference: poor drainage (1), weight of buildings (1), subsidence from mining (1)"
+],
+"ms": "1 mark for each reason plus up to 2 for development (2+2 or 3+1).",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1ci",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Map 1.3. Give two land uses which are in the flood risk zone.",
+"stem": "",
+"figs": [
+[
+"e25c1_1_3.jpg",
+"Map 1.3: The River Dee at Chester"
+]
+],
+"pts": [
+"Chester Racecourse (1)",
+"Road / A548 (1)",
+"Fields or open space (1)",
+"Built-up / residential (1)"
+],
+"ms": "1 mark each for two valid land uses.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1cii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(c)(ii)",
+"m": 1,
+"type": "tick",
+"text": "The risk of flooding in some parts of Chester is 1% or greater. This can also be expressed as a … risk of flooding.",
+"stem": "",
+"figs": [],
+"pts": [
+"1 : 100"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": [
+"1 : 100",
+"1 : 500",
+"1 : 1000"
+],
+"ans": [
+0
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1ciii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(c)(iii)",
+"m": 6,
+"type": "levels",
+"text": "Human factors often increase the risk of river flooding. Explain why.",
+"stem": "",
+"figs": [],
+"pts": [
+"Flooding happens when water can't infiltrate the soil, so runoff reaches rivers quickly.",
+"Urban areas: paving, tarmac and buildings create impermeable surfaces with little storage.",
+"Drains blocked by sediment and leaves.",
+"Deforestation: fewer trees to intercept and take up water, so a higher risk of seasonal floods.",
+"Farming: winter crops leave fields bare, and hedgerow clearance cuts interception and raises surface runoff."
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Thorough and elaborated understanding of the links between human factors and river flooding. Depth shown through chains of reasoning."
+],
+[
+"2",
+"3–4",
+"Elaborated understanding of at least one link (the links between human factors and river flooding)."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1di",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(d)(i)",
+"m": 2,
+"type": "short",
+"text": "Study OS Map 1.4. Describe the location of the village of Huntspill in grid squares 3045 and 3145.",
+"stem": "",
+"figs": [
+[
+"e25c1_1_4.jpg",
+"OS Map 1.4: Part of the Somerset Levels"
+]
+],
+"pts": [
+"Surrounded by drainage ditches / water courses (1)",
+"Between two rivers (1)",
+"Less than 2 km from the coast (1)",
+"Along a main road (1)",
+"South of Burnham-on-Sea (1)"
+],
+"ms": "1 mark each for two points. Distance and direction credited once only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-1dii",
+"c": 1,
+"th": "t1",
+"year": 2025,
+"num": "1(d)(ii)",
+"m": 8,
+"type": "levels",
+"text": "This part of the UK is vulnerable to high rates of landform change in both its coastal and river landscapes. Use the resources to suggest why climate and human activity are two important causes of landform change in this area.",
+"stem": "",
+"figs": [
+[
+"e25c1_1_4.jpg",
+"OS Map 1.4: Part of the Somerset Levels"
+],
+[
+"e25c1_1_5.jpg",
+"Resource Box 1.5: The Somerset Levels and its coastline"
+]
+],
+"pts": [
+"Use the map and photos: no evaluation or judgement is needed.",
+"Climate: a low, flat coast open to Atlantic storms with a long fetch from the south-west, so storm surges, flooding and erosion reshape the coast (e.g. Storm Ciarán, 2023).",
+"High rainfall saturates soils and raises river discharge and velocity on the flat Levels, so rivers flood, change course, damage banks and deposit sediment.",
+"Human activity: sea walls and flood defences (Burnham-on-Sea) reduce erosion but can have unintended effects.",
+"Rhynes dug, rivers straightened and dredged, and a tidal barrier planned at Bridgwater change the Levels' natural character."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application. Comprehensive chains of reasoning give a very thorough analysis of both factors in this area."
+],
+[
+"3",
+"5–6",
+"Thorough application. Detailed analysis of both factors; may be some imbalance."
+],
+[
+"2",
+"3–4",
+"Sound application. A valid but limited analysis of one or both factors."
+],
+[
+"1",
+"1–2",
+"Basic application. Simple statements."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2ai",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(a)(i)",
+"m": 3,
+"type": "short",
+"text": "Describe the pattern of population density in Great Britain. Use Map 2.1a.",
+"stem": "",
+"figs": [
+[
+"e25c1_2_1.jpg",
+"Maps 2.1a and 2.1b: Population density and light at night in Great Britain"
+]
+],
+"pts": [
+"England is the most densely populated (1)",
+"Especially a central belt from the north-west to the south-east (1)",
+"Most of Scotland (1) and Wales (1) is sparsely populated",
+"Exceptions such as south-east Wales (1) or central Scotland (1)"
+],
+"ms": "1 mark each for three valid points.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2aii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(a)(ii)",
+"m": 1,
+"type": "short",
+"text": "Describe the relationship between population density and the amount of light emitted. Use Maps 2.1a and 2.1b.",
+"stem": "",
+"figs": [
+[
+"e25c1_2_1.jpg",
+"Maps 2.1a and 2.1b: Population density and light at night in Great Britain"
+]
+],
+"pts": [
+"The greater the population density, the more light emitted (1), or a positive correlation (1)"
+],
+"ms": "One of these only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2bi",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(b)(i)",
+"m": 1,
+"type": "short",
+"text": "Study Graph 2.2. Give the modal class for the distance travelled to work.",
+"stem": "",
+"figs": [
+[
+"e25c1_2_2.jpg",
+"Graph 2.2: Distance travelled to work in England and Wales, 2021"
+]
+],
+"pts": [
+"2 km to less than 5 km"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2bii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(b)(ii)",
+"m": 1,
+"type": "short",
+"text": "Give the percentage of employed adults that travel more than 20 km to work.",
+"stem": "",
+"figs": [
+[
+"e25c1_2_2.jpg",
+"Graph 2.2: Distance travelled to work in England and Wales, 2021"
+]
+],
+"pts": [
+"8.5% (4.1 + 1.7 + 1.3 + 1.4)"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2biii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(b)(iii)",
+"m": 1,
+"type": "short",
+"text": "Complete the sentence: the regular movement of workers from their home to work is known as …",
+"stem": "",
+"figs": [],
+"pts": [
+"Commuting (1)"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2biv",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(b)(iv)",
+"m": 3,
+"type": "short",
+"text": "Urban areas are closely linked to their surrounding rural areas by this flow of workers along transport routes. Describe one other way in which urban and rural areas are linked.",
+"stem": "",
+"figs": [],
+"pts": [
+"Urban areas provide services, shops, entertainment, health or education (1), with more choice (1), not available in rural areas (1), so they attract people (1)",
+"Rural areas provide leisure and outdoor activities (1) not available in urban areas (1), so they attract people (1)"
+],
+"ms": "1 mark for the way and 2 more for the description.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2ci",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Calculate the population for England and Wales in 2021. Show your working.",
+"stem": "Table 2.3: Population in 2011: 56.1 million. Decrease due to deaths: –5.3 million. Increase due to births: +6.8 million. Change due to migration: +2.0 million.",
+"figs": [],
+"pts": [
+"Working: 56.1 – 5.3 = 50.8, + 6.8 + 2.0 (1)",
+"Answer: 59.6 million (1)"
+],
+"ms": "1 mark for working, 1 for the answer.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2cii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(c)(ii)",
+"m": 4,
+"type": "short",
+"text": "Give two reasons why migration into the UK brings benefits to the country.",
+"stem": "",
+"figs": [],
+"pts": [
+"Unskilled workers fill jobs (1), e.g. seasonal shortages in tourism or farming (1), less desirable or low-paid work (1)",
+"Highly skilled workers (1) in health and education (1), highly qualified (1), raising tax revenue (1)",
+"Cultural enrichment and diversity (1): food, sport (1)",
+"Younger migrants help with an ageing population (1)"
+],
+"ms": "1 mark per reason plus up to 2 for development (2+2 or 3+1). Don't credit tax revenue twice.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2di",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(d)(i)",
+"m": 4,
+"type": "short",
+"text": "Global cities are connected with other places at a global scale. Describe two ways in which global cities are well-connected.",
+"stem": "",
+"figs": [],
+"pts": [
+"Transport hubs (1) such as major airports or ports (1)",
+"Financial centres (1) such as banking headquarters (1)",
+"Commercial centres and trade (1), a base for TNCs (1)",
+"Political, cultural, social or sporting links"
+],
+"ms": "1 mark per way plus up to 2 for development (2+2 or 3+1).",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-2dii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(d)(ii)",
+"m": 6,
+"type": "levels",
+"text": "Explain why there are social and cultural patterns within an HIC global city you have studied.",
+"stem": "",
+"figs": [],
+"pts": [
+"Social and cultural patterns are often linked.",
+"Distinct neighbourhoods of wealth and poverty, with different incomes, living standards and house prices.",
+"Where unemployment is high or jobs are part-time or low-paid, more households live in poverty.",
+"Multicultural cities: ethnic minorities live in distinct neighbourhoods with their own shops and cultural centres.",
+"In the UK, large communities descended from economic migrants live close to family."
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Thorough, elaborated explanation of both social and cultural patterns, with chains of reasoning and a specific example."
+],
+[
+"2",
+"3–4",
+"Elaborated explanation of some social and/or cultural patterns; may be generic."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements; description rather than explanation."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": "Band 1 only if the city isn't named or isn't in an HIC."
+},
+{
+"id": "e25-c1-2diii",
+"c": 1,
+"th": "t2",
+"year": 2025,
+"num": "2(d)(iii)",
+"m": 8,
+"type": "levels",
+"text": "Many global cities, such as Mexico City, are located in NICs or LICs. 'The positives for people living in these global cities outweigh the negatives.' How far do you agree? Use evidence in Resource Box 2.4 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c1_2_4.jpg",
+"Resource Box 2.4: Information about Mexico City"
+]
+],
+"pts": [
+"Disagree: high population growth, poverty and deprivation.",
+"Slums and informal housing: overcrowded, without electricity or clean water, so diseases such as cholera, typhoid and dysentery.",
+"Other environmental issues and congestion (air pollution, traffic jams in the resource box).",
+"Agree: growing economies with formal jobs and an emerging middle class.",
+"A thriving informal sector adds money and recycling; varied services and transport (bus network, railways).",
+"NICs can afford sustainable urban renewal schemes."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": true,
+"note": "Plus up to 4 marks for spelling, punctuation, grammar and specialist terms (high 4, intermediate 2–3, threshold 1)."
+},
+{
+"id": "e25-c1-3a",
+"c": 1,
+"th": "t3",
+"year": 2025,
+"num": "3(a)",
+"m": 2,
+"type": "short",
+"text": "Give two impacts of earthquakes on infrastructure.",
+"stem": "",
+"figs": [],
+"pts": [
+"Roads or railways fractured or blocked by landslides (1)",
+"Bridges destroyed (1)",
+"Water supplies contaminated (1)",
+"Power lines damaged (1)",
+"Buildings collapse (1); high cost of rebuilding (1)"
+],
+"ms": "1 mark each for two different impacts.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-3b",
+"c": 1,
+"th": "t3",
+"year": 2025,
+"num": "3(b)",
+"m": 4,
+"type": "levels",
+"text": "Explain why ocean trenches are found at destructive plate margins.",
+"stem": "",
+"figs": [],
+"pts": [
+"At a destructive margin two plates move towards each other; they meet at the subduction zone.",
+"Convection currents or gravity pull the older, denser oceanic crust down, so it bends and slides back into the mantle.",
+"This forms long, narrow, deep trenches in the sea bed, e.g. around the Pacific."
+],
+"ms": "",
+"lv": [
+[
+"2",
+"3–4",
+"Understanding of the link between destructive margins and ocean trenches shown through elaborated explanation."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-3ci",
+"c": 1,
+"th": "t3",
+"year": 2025,
+"num": "3(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Map 3.1. Give the latitude and longitude of Goma.",
+"stem": "",
+"figs": [
+[
+"e25c1_3_1.jpg",
+"Map 3.1: The location of Goma"
+]
+],
+"pts": [
+"Latitude: 1° or 2°S (1)",
+"Longitude: 29°E (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-3cii",
+"c": 1,
+"th": "t3",
+"year": 2025,
+"num": "3(c)(ii)",
+"m": 8,
+"type": "levels",
+"text": "Are communities located close to volcanoes along constructive plate margins more vulnerable than those in other volcanic areas? Justify your reasons. Use evidence in Resource Box 3.2 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c1_3_2.jpg",
+"Resource Box 3.2: A volcanic area on a constructive boundary (Mount Nyiragongo)"
+]
+],
+"pts": [
+"Agree: active stratovolcanoes like Nyiragongo are explosive and bring many hazards (lava moving at 64 km/h towards Goma in 2021).",
+"Powerful eruptions destroy crops and homes, cost money and damage infrastructure.",
+"Large populations (Goma 670,000, Gisenyi 270,000) include especially vulnerable groups; LICs such as DRC and Rwanda can't cope or reduce the threat.",
+"Iceland is a very active hotspot on a constructive margin.",
+"Disagree: most constructive-margin volcanoes are shield volcanoes with runny, low-gas lava.",
+"Stratovolcanoes are more common at destructive margins (fold mountains, island arcs); some are dormant or extinct.",
+"All communities near volcanoes are vulnerable; vulnerability is linked more to poverty than to location."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-4a",
+"c": 1,
+"th": "t4",
+"year": 2025,
+"num": "4(a)",
+"m": 2,
+"type": "short",
+"text": "Give two ways in which the risk of coastal floods could be reduced.",
+"stem": "",
+"figs": [],
+"pts": [
+"Hard engineering (1)",
+"Soft engineering (1)",
+"Hazard mapping (1)",
+"Monitoring (1)",
+"Shoreline Management Plans (1)",
+"Emergency planning / evacuation (1)"
+],
+"ms": "1 mark each for two different ways.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-4b",
+"c": 1,
+"th": "t4",
+"year": 2025,
+"num": "4(b)",
+"m": 4,
+"type": "levels",
+"text": "Explain why sea level rise may lead to more environmental refugees in the future.",
+"stem": "",
+"figs": [],
+"pts": [
+"Environmental refugees have to flee their homes because of natural disasters.",
+"Sea level rise increases coastal erosion and flooding, so farmland is lost, water supplies contaminated and infrastructure destroyed.",
+"People in developing countries and Small Island States are most at risk, and the poorest are most likely to move."
+],
+"ms": "",
+"lv": [
+[
+"2",
+"3–4",
+"Understanding of the link between people and the environment shown through elaborated explanation."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-4ci",
+"c": 1,
+"th": "t4",
+"year": 2025,
+"num": "4(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Map 4.1. Give the latitude and longitude of Port Harcourt.",
+"stem": "",
+"figs": [
+[
+"e25c1_4_1.jpg",
+"Map 4.1: The location of Port Harcourt"
+]
+],
+"pts": [
+"Latitude: 5° or 6°N (1)",
+"Longitude: 7°E (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c1-4cii",
+"c": 1,
+"th": "t4",
+"year": 2025,
+"num": "4(c)(ii)",
+"m": 8,
+"type": "levels",
+"text": "Are communities located at the mouths of major rivers more vulnerable than those in other low-lying areas? Justify your reasons. Use evidence in Resource Box 4.2 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c1_4_2.jpg",
+"Resource Box 4.2: Low-lying coastal areas near the mouths of rivers"
+]
+],
+"pts": [
+"Agree: large populations at river mouths, especially in low and middle income countries, include very vulnerable groups (Port Harcourt: 1.9 million, densely populated).",
+"Many of these countries can't cope with the impacts or reduce the threat.",
+"Informal housing is built without planning along waterways and seafronts because the land is flat; soft land erodes easily; land is sinking.",
+"Disagree: HICs can build sea walls and barriers, or use managed realignment to store water (e.g. New Orleans has more resources).",
+"Vulnerability is linked more to poverty than location; all communities by the sea are vulnerable.",
+"Many low-lying areas are Small Island Developing States, surrounded by sea."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1ai",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(a)(i)",
+"m": 2,
+"type": "tick",
+"text": "Study Map 1.1. Tick the two correct statements about tropical rainforests.",
+"stem": "",
+"figs": [
+[
+"e25c2_1_1.jpg",
+"Map 1.1: The location of tropical rainforests"
+]
+],
+"pts": [
+"There are none in Europe (1)",
+"They are found between 30° north and south of the equator (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": [
+"They are found mainly in the southern hemisphere.",
+"There are none in Europe.",
+"They are found between 30° north and south of the equator.",
+"They are found mainly in Africa.",
+"They are found in countries 40° north and south of the equator."
+],
+"ans": [
+1,
+2
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1aii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(a)(ii)",
+"m": 3,
+"type": "short",
+"text": "Give three characteristics of vegetation found in tropical rainforests.",
+"stem": "",
+"figs": [],
+"pts": [
+"Dense (1); layers such as canopy and emergents (1)",
+"Wide variety of species (1)",
+"Shallow or buttress roots (1); lianas (1)",
+"Waxy, large leaves with drip tips (1)",
+"Tall trees, rapid growth all year (1); smooth bark (1)"
+],
+"ms": "1 mark for each correct idea.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1aiii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(a)(iii)",
+"m": 4,
+"type": "short",
+"text": "Give two reasons why people use tropical rainforest ecosystems.",
+"stem": "",
+"figs": [],
+"pts": [
+"Mining (1) because they're rich in minerals (1)",
+"Logging (1) for hardwood (1)",
+"HEP or water supply (1): very high rainfall and large rivers to dam (1)",
+"Agriculture, plantations, cattle ranching (1): land available, demand for beef, soya, palm oil (1)",
+"Tourism / ecotourism (1); medicines from plants (1)"
+],
+"ms": "1 mark per reason plus up to 2 for elaboration (2+2 or 3+1).",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1bi",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(b)(i)",
+"m": 1,
+"type": "short",
+"text": "Study Map 1.2. Name the type of shading on this map.",
+"stem": "",
+"figs": [
+[
+"e25c2_1_2.jpg",
+"Map 1.2: Maximum temperatures in the UK on 19 July 2022"
+]
+],
+"pts": [
+"Choropleth (1)"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1bii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(b)(ii)",
+"m": 3,
+"type": "short",
+"text": "Describe the pattern of maximum temperatures shown on the map.",
+"stem": "",
+"figs": [
+[
+"e25c2_1_2.jpg",
+"Map 1.2: Maximum temperatures in the UK on 19 July 2022"
+]
+],
+"pts": [
+"Highest in central / eastern (1) England (1)",
+"Lower in the north (1), Scotland (1), Northern Ireland (1)",
+"Over 40°C in central or eastern England (1)",
+"Most of Wales 31–35°C (1)",
+"Far south-west England stayed below 30°C (1)"
+],
+"ms": "1 mark per correct descriptor.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1biii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(b)(iii)",
+"m": 1,
+"type": "short",
+"text": "Study Table 1.3. Give the median temperature value in the table.",
+"stem": "Table 1.3 (°C): Coningsby 40.3, St James's Park 40.2, Gringley-on-the-Hill 40.1, Charlwood 39.9, Wittering 39.9, Bramham 39.8, Topcliffe 39.6, Sheffield 39.4, Marham 39.2, Santon Downham 39.0, Faversham 39.0.",
+"figs": [],
+"pts": [
+"39.8°C (1)"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1biv",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(b)(iv)",
+"m": 1,
+"type": "short",
+"text": "Give one disadvantage of using median values.",
+"stem": "",
+"figs": [],
+"pts": [
+"Doesn't use all the data or the full distribution (1)",
+"Doesn't show extremes or anomalies (1)",
+"Skewed data can make it unrepresentative (1)"
+],
+"ms": "One of these.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1ci",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Give two impacts of high-pressure weather hazards on people.",
+"stem": "",
+"figs": [],
+"pts": [
+"Heat stroke, sunburn, dehydration (1)",
+"Water shortages, hosepipe bans (1)",
+"Deaths (1); wildfire damage to property (1)",
+"Crop losses, food shortages (1)",
+"Cold: ice and freezing fog on roads (1), higher energy bills (1)"
+],
+"ms": "1 mark per idea, clearly linked to people.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1cii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(c)(ii)",
+"m": 3,
+"type": "short",
+"text": "Describe the responses to one high-pressure weather hazard in a location you have studied.",
+"stem": "",
+"figs": [],
+"pts": [
+"Emergency services on alert / critical incident (1) to put out wildfires (1)",
+"Red weather warnings (1) to raise awareness (1)",
+"Heat health alerts (1) so people keep safe (1); advice on keeping cool (1)",
+"Hosepipe bans (1); emergency food aid (1); evacuation (1); recovery funding (1)"
+],
+"ms": "1 mark per idea or development. Maximum 2 with no name or location.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1ciii",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(c)(iii)",
+"m": 6,
+"type": "levels",
+"text": "The pattern of global atmospheric circulation creates areas of high and low pressure. Explain why. You may use a diagram.",
+"stem": "",
+"figs": [],
+"pts": [
+"Low pressure at the equator: more solar radiation, warm air is less dense so it rises and cools.",
+"High pressure in the subtropics and at the poles: cold, dense air sinks from the upper atmosphere.",
+"Low pressure in mid-latitudes where polar air meets warmer tropical air, which is forced to rise.",
+"Top answers may (but needn't) name the cells and winds, e.g. trade winds, easterlies."
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Thorough and elaborated understanding of the link between atmospheric circulation and high and low pressure. Depth shown through chains of reasoning."
+],
+[
+"2",
+"3–4",
+"Elaborated understanding of at least one link (the link between atmospheric circulation and high and low pressure)."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-1d",
+"c": 2,
+"th": "t5",
+"year": 2025,
+"num": "1(d)",
+"m": 8,
+"type": "levels",
+"text": "The UK can respond effectively to low-pressure hazards such as Storm Babet. How far do you agree? Use evidence in Resource Box 1.4 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c2_1_4.jpg",
+"Resource Box 1.4: Storm Babet, October 2023"
+]
+],
+"pts": [
+"For: Met Office warnings (red in Scotland) told people how severe it would be and the likely impacts.",
+"The army was deployed, rescues were carried out, schools closed and people evacuated; photos show fallen trees being cleared.",
+"Against: huge waves, widespread flooding lasting days, almost twice the monthly rainfall in places.",
+"Seven deaths and cancelled rail services.",
+"Possible lack of investment in flood defences; comparisons with other storms are credited."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2ai",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(a)(i)",
+"m": 1,
+"type": "tick",
+"text": "What does NGO stand for?",
+"stem": "",
+"figs": [],
+"pts": [
+"Non-Governmental Organisation"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": [
+"New Governmental Organisation",
+"Non-Geopolitical Organisation",
+"Non-Governmental Organisation"
+],
+"ans": [
+2
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2aii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(a)(ii)",
+"m": 1,
+"type": "short",
+"text": "Define emergency aid.",
+"stem": "",
+"figs": [],
+"pts": [
+"Support given during or after a natural disaster, conflict or famine (1)"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2aiii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(a)(iii)",
+"m": 3,
+"type": "short",
+"text": "Study Graph 2.1. Complete the paragraph using: Afghanistan, Ethiopia, India, 7, 8, 9, Asia, Africa, Europe.",
+"stem": "In 2022, the country given the most aid by the UK was ______. £342 million was given to Ukraine, which is ______ times the amount given to Zimbabwe. The continent that had the most countries receiving aid was ______.",
+"figs": [
+[
+"e25c2_2_1.jpg",
+"Graph 2.1: Development aid given by the UK in 2022"
+]
+],
+"pts": [
+"Afghanistan (1)",
+"9 (1)",
+"Africa (1)"
+],
+"ms": "1 mark each.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2aiv",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(a)(iv)",
+"m": 2,
+"type": "short",
+"text": "Give one reason why development aid can help to reduce inequalities in LICs or NICs.",
+"stem": "",
+"figs": [],
+"pts": [
+"Water or electricity (1) improves quality of life in remote areas (1)",
+"Education (1) improves children's life chances (1)",
+"Farming methods (1) raise yields and food security (1)",
+"Healthcare (1) gives access to hospitals and trained staff (1)",
+"Infrastructure (1) improves access to services (1)"
+],
+"ms": "1 mark for the reason, 1 for development.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2bi",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(b)(i)",
+"m": 1,
+"type": "short",
+"text": "Complete Graph 2.2: the number of people employed in producing bananas is 20,300.",
+"stem": "",
+"figs": [
+[
+"e25c2_2_2.jpg",
+"Graph 2.2: Numbers employed in Fair Trade for selected products"
+]
+],
+"pts": [
+"Bar drawn at 20,300 (1)"
+],
+"ms": "1 mark for the correct bar.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2bii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(b)(ii)",
+"m": 1,
+"type": "short",
+"text": "Give one reason why a bar graph is a suitable technique to present the data in Graph 2.2.",
+"stem": "",
+"figs": [
+[
+"e25c2_2_2.jpg",
+"Graph 2.2: Numbers employed in Fair Trade for selected products"
+]
+],
+"pts": [
+"Shows discrete data or categories (1)",
+"Easy to compare bars (1)"
+],
+"ms": "One of these.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2biii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(b)(iii)",
+"m": 1,
+"type": "short",
+"text": "Suggest an alternative technique to present the information shown on Graph 2.2.",
+"stem": "",
+"figs": [],
+"pts": [
+"Pie chart, pictogram, divided bar chart or proportional symbols (1)"
+],
+"ms": "One of these.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2biv",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(b)(iv)",
+"m": 2,
+"type": "short",
+"text": "77% of the £31.8 million profit made producing Fair Trade bananas in 2022 was spent on services for the workers and their families. Calculate the amount spent. Show your working.",
+"stem": "",
+"figs": [],
+"pts": [
+"0.77 × 31.8 (1)",
+"£24.5 million (accept 24.486 or 24.49) (1)"
+],
+"ms": "1 for working, 1 for the answer.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2bv",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(b)(v)",
+"m": 6,
+"type": "levels",
+"text": "Fair Trade can have a positive impact on development. Explain why.",
+"stem": "",
+"figs": [],
+"pts": [
+"A minimum price gives a stable income that can be reinvested in social and economic development.",
+"A fair price reduces poverty and raises living standards.",
+"Standards protect workers' rights and improve working conditions and quality of life.",
+"Benefits trickle down from producers to workers and communities.",
+"Raises awareness, so more people buy Fair Trade; less profit for MNCs, more for producers."
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Thorough and elaborated understanding of the link between Fair Trade and development. Depth shown through chains of reasoning."
+],
+[
+"2",
+"3–4",
+"Elaborated understanding of at least one link (the link between Fair Trade and development)."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2ci",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(c)(i)",
+"m": 1,
+"type": "short",
+"text": "Give one cause of uneven development on a global scale.",
+"stem": "",
+"figs": [],
+"pts": [
+"War or conflict; harsh climate; legacy of colonialism; natural hazards; corruption; lack of resources; trade rules or tariffs; debt (1)"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2cii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(c)(ii)",
+"m": 2,
+"type": "short",
+"text": "Give two factors which mean MNCs often choose to locate in multiple countries.",
+"stem": "",
+"figs": [],
+"pts": [
+"Cheap labour (1); skilled labour (1)",
+"Resources available (1)",
+"Weaker environmental or safety rules (1)",
+"Local markets, trade blocs (1)",
+"Less competition (1); lower taxes (1); brand publicity (1)"
+],
+"ms": "1 mark each.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2ciii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(c)(iii)",
+"m": 3,
+"type": "short",
+"text": "Describe the disadvantages that MNCs cause in an LIC or NIC you have studied.",
+"stem": "",
+"figs": [],
+"pts": [
+"Poor working conditions (1) leading to long-term health problems (1)",
+"Low wages (1) so basic needs can't be met (1)",
+"The MNC may leave (1), leaving workers without income (1)",
+"Environmental damage: water abstraction (1), pollution (1)",
+"Child labour (1) instead of education (1)"
+],
+"ms": "1 mark per descriptor. Maximum 2 if the country isn't an LIC or NIC.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2di",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(d)(i)",
+"m": 2,
+"type": "short",
+"text": "Give one reason why there are regional inequalities in the UK.",
+"stem": "",
+"figs": [],
+"pts": [
+"Lack of investment in infrastructure (1) so access differs (1)",
+"Decline of industry (1) so higher unemployment (1)",
+"Remote or upland locations (1) with poorer services (1)",
+"Less investment in education or health (1) so skills gaps (1)",
+"Government policy (1)"
+],
+"ms": "1 mark for the reason, 1 for development.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-2dii",
+"c": 2,
+"th": "t6",
+"year": 2025,
+"num": "2(d)(ii)",
+"m": 8,
+"type": "levels",
+"text": "Evaluate the success of strategies to create growth in deprived regions of the UK. Use evidence in Resource Box 2.3 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c2_2_3.jpg",
+"Resource Box 2.3: Jaywick and the Sunspot development"
+]
+],
+"pts": [
+"For: £5.3 million Sunspot investment in shops, offices, a market and community services.",
+"Better cycle links to nearby towns, and construction jobs; possible positive multiplier.",
+"Against: Jaywick's problems are huge (one of the most deprived areas); construction jobs don't last.",
+"Poor housing and health may be too deep-rooted for one project; money may not reach those who need it most.",
+"Top answers weigh social, economic and environmental success; other places are equally valid."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": true,
+"note": "Plus up to 4 marks for spelling, punctuation, grammar and specialist terms (high 4, intermediate 2–3, threshold 1)."
+},
+{
+"id": "e25-c2-3ai",
+"c": 2,
+"th": "t7",
+"year": 2025,
+"num": "3(a)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Map 3.1. Describe the pattern of cases of malaria in Africa per 1000 people in 2020.",
+"stem": "",
+"figs": [
+[
+"e25c2_3_1.jpg",
+"Map 3.1: Cases of malaria in Africa per 1000 people, 2020"
+]
+],
+"pts": [
+"Lowest in the north and south (1)",
+"Highest in the centre / west (1)",
+"An area of 101–500 per 1000 in east Africa (1)",
+"Mostly between the tropics, highest near the equator (1)"
+],
+"ms": "1 mark per descriptor.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-3aii",
+"c": 2,
+"th": "t7",
+"year": 2025,
+"num": "3(a)(ii)",
+"m": 2,
+"type": "short",
+"text": "Give two ways in which malaria can be tackled.",
+"stem": "",
+"figs": [],
+"pts": [
+"Vaccines or medication (1)",
+"Education programmes (1)",
+"Insecticide-treated nets (1)",
+"Draining stagnant water (1)",
+"Repellent; covering arms and legs at night (1)",
+"Better healthcare to treat malaria (1)"
+],
+"ms": "1 mark per idea.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-3bi",
+"c": 2,
+"th": "t7",
+"year": 2025,
+"num": "3(b)(i)",
+"m": 4,
+"type": "levels",
+"text": "Explain why bottom-up approaches to development are often more effective than top-down approaches.",
+"stem": "",
+"figs": [],
+"pts": [
+"More sustainable: communities take part in decisions, so it lasts and fits the situation.",
+"Small-scale projects suit the local environment and community.",
+"Local people gain skills, education and jobs: security for the future.",
+"Usually no strings attached such as loans or debt."
+],
+"ms": "",
+"lv": [
+[
+"2",
+"3–4",
+"Understanding of the links between bottom-up approaches and effective development shown through elaborated explanation."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-3bii",
+"c": 2,
+"th": "t7",
+"year": 2025,
+"num": "3(b)(ii)",
+"m": 8,
+"type": "levels",
+"text": "The challenges of child labour in Madagascar are too difficult to overcome successfully. To what extent do you agree? Use Resource Box 3.2 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c2_3_2.jpg",
+"Resource Box 3.2: Child labour in mica mining, Madagascar"
+]
+],
+"pts": [
+"Against: UNICEF and the ILO are working on it; 2021 raised awareness.",
+"Money for basic needs (12,000 families helped) means children needn't work; parents learn why school matters.",
+"Better working conditions reduce the harm.",
+"For: over 11,000 children in mica mining and nearly half of all children in child labour.",
+"Injuries and breathing problems; families need the income; 90% of mines are illegal, so hard to control.",
+"Examples from other places are equally valid."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-4ai",
+"c": 2,
+"th": "t8",
+"year": 2025,
+"num": "4(a)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Map 4.1. Describe the pattern of the percentage of land covered by forest in Africa in 2020.",
+"stem": "",
+"figs": [
+[
+"e25c2_4_1.jpg",
+"Map 4.1: Percentage of land in Africa covered by forest, 2020"
+]
+],
+"pts": [
+"Lowest in the north / north-east and south (1)",
+"Highest south of the equator or in a small part of west Africa (1)",
+"Highest-cover country on the west coast (1)",
+"Mostly between the tropics (1)"
+],
+"ms": "1 mark per descriptor.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-4aii",
+"c": 2,
+"th": "t8",
+"year": 2025,
+"num": "4(a)(ii)",
+"m": 2,
+"type": "short",
+"text": "Give two factors which affect ecological footprints.",
+"stem": "",
+"figs": [],
+"pts": [
+"Land used (1)",
+"Food, energy or water used (1)",
+"Food miles or another carbon-footprint factor (1)",
+"Type of energy or transport (1)",
+"Waste disposal (1); lifestyle (1)"
+],
+"ms": "1 mark per idea.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-4bi",
+"c": 2,
+"th": "t8",
+"year": 2025,
+"num": "4(b)(i)",
+"m": 4,
+"type": "levels",
+"text": "Explain why there is a link between consumerism and ecosystem destruction.",
+"stem": "",
+"figs": [],
+"pts": [
+"Demand for soya and palm oil destroys tropical forests: habitats lost, nutrient cycles disrupted, local climate affected.",
+"Transporting products raises CO2 and carbon footprints, so climate and habitats change; sea level rise threatens salt marshes and mangroves.",
+"Waste such as plastics reaches rivers and seas, harming species and building up in food chains."
+],
+"ms": "",
+"lv": [
+[
+"2",
+"3–4",
+"Understanding of the links between consumerism and ecosystem destruction shown through elaborated explanation."
+],
+[
+"1",
+"1–2",
+"Simple, valid statements show basic understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c2-4bii",
+"c": 2,
+"th": "t8",
+"year": 2025,
+"num": "4(b)(ii)",
+"m": 8,
+"type": "levels",
+"text": "The challenges of ecosystem destruction in Madagascar are too difficult to overcome successfully. To what extent do you agree? Use Resource Box 4.2 and your own knowledge.",
+"stem": "",
+"figs": [
+[
+"e25c2_4_2.jpg",
+"Resource Box 4.2: Gemstone mining near Lake Alaotra, Madagascar"
+]
+],
+"pts": [
+"For: demand for gemstones and the income they bring; illegal mines are hard to control and monitor.",
+"Sediment washing into the lake, a destroyed hillside, threats to lemurs, birds and conservation work.",
+"Against: the Ministry of Mines tried to close a mine and some sales were banned.",
+"Government and conservationists are raising awareness and want mining kept away from high-biodiversity areas.",
+"Top answers discuss the extent of 'difficulty'; other places are equally valid."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"7–8",
+"Exceptional application of knowledge and understanding. Comprehensive, relevant chains of reasoning give a very thorough response, with balanced and effective use of wider geographical understanding to support the decision."
+],
+[
+"3",
+"5–6",
+"Thorough application of knowledge and understanding. Relevant chains of reasoning give a detailed response, using wider geographical understanding to support the decision."
+],
+[
+"2",
+"3–4",
+"Sound application of knowledge and understanding. Some elaboration gives a valid but limited response."
+],
+[
+"1",
+"1–2",
+"Some basic application of knowledge and understanding. Simple statements, with limited use of geographical understanding."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1ai",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(a)(i)",
+"m": 1,
+"type": "short",
+"text": "Study Map 1.1. Give the six-figure grid reference of site 1.",
+"stem": "",
+"figs": [
+[
+"e25c3_1_1.jpg",
+"Map 1.1: Ten measurement sites on Hallam Moors, Peak District"
+]
+],
+"pts": [
+"247 863 (accept 248 and 864) (1)"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1aii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(a)(ii)",
+"m": 1,
+"type": "tick",
+"text": "Tick the correct distance between sites 3 and 6.",
+"stem": "",
+"figs": [
+[
+"e25c3_1_1.jpg",
+"Map 1.1: Ten measurement sites on Hallam Moors, Peak District"
+]
+],
+"pts": [
+"500 m"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": [
+"100 m",
+"250 m",
+"500 m"
+],
+"ans": [
+2
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1aiii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(a)(iii)",
+"m": 2,
+"type": "short",
+"text": "Give one strength of using an equal distance to select these measurement sites on Hallam Moors.",
+"stem": "",
+"figs": [
+[
+"e25c3_1_1.jpg",
+"Map 1.1: Ten measurement sites on Hallam Moors, Peak District"
+]
+],
+"pts": [
+"Easy to follow and quicker to cover (1) a large area of moorland (1)",
+"Streams and marsh are hard to reach (1), so it avoids bias in choosing sites (1)",
+"A quick, convenient system to follow (1)"
+],
+"ms": "Statement plus elaboration for 2. Maximum 1 with no reference to the map.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1b",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(b)",
+"m": 2,
+"type": "short",
+"text": "The mean infiltration rate for wet conditions is 1.0 mm/min. Calculate the mean infiltration rate for dry conditions. Show your working.",
+"stem": "Dry conditions (mm/min), sites 1–10: 0.4, 1.4, 4.1, 2.6, 4.3, 2.4, 4.1, 3.4, 2.2, 3.1. Wet: 0.2, 0.7, 1.3, 0.8, 2.6, 0.3, 1.3, 1.6, 0.3, 0.9.",
+"figs": [],
+"pts": [
+"Add all values and divide by 10 (1)",
+"2.8 mm/min (1)"
+],
+"ms": "1 for working, 1 for the answer.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1ci",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(c)(i)",
+"m": 1,
+"type": "short",
+"text": "What is the modal class of the wet measurements shown in Table 1.3?",
+"stem": "Table 1.3 (wet / dry measurements): 0 to 1: 6 / 1. 1.1 to 2: 3 / 1. 2.1 to 3: 1 / 3. 3.1 to 4: 0 / 2. 4.1 to 5: 0 / 3.",
+"figs": [],
+"pts": [
+"0 to 1 (not '0' or '1')"
+],
+"ms": "This answer only.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1cii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(c)(ii)",
+"m": 1,
+"type": "short",
+"text": "Complete Graph 1.4 using data from Table 1.3.",
+"stem": "",
+"figs": [
+[
+"e25c3_1_4.jpg",
+"Graph 1.4: Infiltration rates by category for dry measurements"
+]
+],
+"pts": [
+"Column drawn at 3 for 4.1 to 5, with no gap (1)"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1d",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(d)",
+"m": 4,
+"type": "short",
+"text": "Give two conclusions you could draw from the students' results on infiltration rates in wet and dry conditions. Use evidence from the resources.",
+"stem": "",
+"figs": [
+[
+"e25c3_1_1.jpg",
+"Map 1.1: Ten measurement sites on Hallam Moors, Peak District"
+]
+],
+"pts": [
+"Infiltration is lower in wet conditions (1): mean 1.0 vs 2.8 mm/min (1)",
+"Site 5 has the highest rates (1)",
+"Dry conditions show a larger range (1)",
+"Sites near rivers have lower rates (1), e.g. site 1 by a river junction, 0.2 mm/min wet (1)",
+"As the rate rises, wet measurements fall (1): 6 at 0–1 but 0 at 4.1–5 (1)"
+],
+"ms": "1 mark per conclusion plus elaboration or data (2+2 or 3+1). Don't credit opposites.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1ei",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(e)(i)",
+"m": 2,
+"type": "short",
+"text": "Your own fieldwork: give one reason your fieldwork location was suitable to investigate geographical flows.",
+"stem": "",
+"figs": [],
+"pts": [
+"Shallow river with safe access (1), only knee-deep (1)",
+"Permission from the National Park (1) to study walker flows on footpaths (1)",
+"A CBD small or busy enough (1) to count traffic or pedestrians in a day (1)",
+"A coast where longshore drift could be studied (1)"
+],
+"ms": "1 for a reason linked to your fieldwork, 1 for an example.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-1eii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "1(e)(ii)",
+"m": 4,
+"type": "levels",
+"text": "Your own fieldwork: explain why one or more data presentation methods you used were suitable to show your results.",
+"stem": "",
+"figs": [],
+"pts": [
+"Flow diagrams / arrows: show size and direction.",
+"Line graphs: trends in continuous data over time.",
+"Rose diagrams: orientation data.",
+"Isolines on maps: density of flows.",
+"Located bars or proportional symbols on maps: give geographical context."
+],
+"ms": "",
+"lv": [
+[
+"2",
+"3–4",
+"Detailed: elaborated statements for the methods named, with specific examples from your own fieldwork."
+],
+[
+"1",
+"1–2",
+"Basic: simple statements with limited reasoning, in the context of your fieldwork."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2a",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(a)",
+"m": 2,
+"type": "tick",
+"text": "Study Photograph 2.1. Tick two enquiry questions that could be chosen in an investigation of sustainable communities in Shropshire.",
+"stem": "",
+"figs": [
+[
+"e25c3_2_1.jpg",
+"Photograph 2.1: A town in Shropshire"
+]
+],
+"pts": [
+"Pedestrianisation of town centres (1)",
+"River flood defences into the 2030s (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": [
+"How might pedestrianisation of town centres benefit residents in Shropshire?",
+"What types of vegetation can be found along rivers in Shropshire?",
+"In which months do river levels rise in Shropshire?",
+"Are the river flood defences maintained well enough to last into the 2030s?",
+"What types of retail provision are most common in Shropshire?"
+],
+"ans": [
+0,
+3
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2b",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(b)",
+"m": 4,
+"type": "short",
+"text": "Study Resource File 2.2. Give one strength and one weakness of using this secondary data in an investigation on sustainable communities.",
+"stem": "",
+"figs": [
+[
+"e25c3_2_2.jpg",
+"Resource File 2.2: The planned Benthall Grange development"
+]
+],
+"pts": [
+"Strength: lots of types of information (1), so a range of sustainability issues (1) and valid conclusions (1)",
+"Strength: the image shows what the site was like (1) and its brownfield potential (1)",
+"Weakness: from the developer's website (1), so may be biased (1)",
+"Weakness: not quantified (1), so hard to draw conclusions (1); no date (1), so less reliable (1)"
+],
+"ms": "1 + up to 2 for each of strength and weakness (2+2 or 3+1). Maximum 2 with no reference to the resource.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2ci",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(c)(i)",
+"m": 2,
+"type": "short",
+"text": "Students selected people by asking anyone who walked past them. Suggest one improvement to this sampling method.",
+"stem": "",
+"figs": [],
+"pts": [
+"Random numbers to choose people (1) to reduce bias (1)",
+"Systematic: every 10th person (1) to avoid bias (1)",
+"Stratified by age or gender (1)",
+"Check they're local (1)",
+"Repeat at different times or places (1) for a more representative sample (1)"
+],
+"ms": "1 for the improvement, 1 for elaboration.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2cii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(c)(ii)",
+"m": 3,
+"type": "short",
+"text": "Study Graph 2.3. Complete the statements.",
+"stem": "Approximately ___ percent of people agreed that there are enough schools and hospitals. Local residents are split almost 50:50 about the number of ___. The main cause for concern among people was the lack of ___.",
+"figs": [
+[
+"e25c3_2_3.jpg",
+"Graph 2.3: Questionnaire results from local residents"
+]
+],
+"pts": [
+"74% (accept 73–75%) (1)",
+"Bus stops and train stations (1)",
+"Jobs / employment (1)"
+],
+"ms": "1 mark each.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2ciii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(c)(iii)",
+"m": 1,
+"type": "tick",
+"text": "Tick the correct alternative graph that could be used to represent the data in Graph 2.3.",
+"stem": "",
+"figs": [
+[
+"e25c3_2_3.jpg",
+"Graph 2.3: Questionnaire results from local residents"
+]
+],
+"pts": [
+"Pictogram"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": [
+"Scatter graph",
+"Pictogram",
+"Dispersion graph"
+],
+"ans": [
+1
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-2d",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "2(d)",
+"m": 6,
+"type": "levels",
+"text": "Your own fieldwork on sustainability: evaluate the strengths and weaknesses of your data collection methods.",
+"stem": "",
+"figs": [],
+"pts": [
+"Sampling",
+"Suitability for the aim",
+"Range of methods; adapted rather than generic methods",
+"Mix of primary and secondary data",
+"Equipment",
+"Qualitative and quantitative data",
+"Band 3 can go into depth on one method"
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Comprehensive: detailed, elaborated strengths and weaknesses with specific examples from your own fieldwork."
+],
+[
+"2",
+"3–4",
+"Detailed: elaborated strength(s) and/or weakness(es), with one or more examples."
+],
+[
+"1",
+"1–2",
+"Basic: simple, general statements in the context of your fieldwork."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3a",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(a)",
+"m": 2,
+"type": "tick",
+"text": "Study Map 3.1. Tick two correct statements.",
+"stem": "",
+"figs": [
+[
+"e25c3_3_1.jpg",
+"Map 3.1: Potential of some UK urban areas to produce food"
+]
+],
+"pts": [
+"Aberdeen and Middlesbrough highest at 280 kg/yr (1)",
+"Bristol equal lowest (1)"
+],
+"ms": "Zero if more than two ticks.",
+"lv": null,
+"opts": [
+"There are equal numbers of cities in all categories.",
+"Aberdeen and Middlesbrough have the highest potential per person to produce food at 280 kg/yr.",
+"Cambridge has the lowest potential per person to produce food at 170 kg/yr.",
+"There is an increasingly high potential to produce food as you go further north in the UK.",
+"Bristol has the equal lowest potential to produce food of the urban areas on this map."
+],
+"ans": [
+1,
+4
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3bi",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(b)(i)",
+"m": 2,
+"type": "short",
+"text": "Study Diagram 3.2. Calculate the percentage decrease in hedgehogs from the 1950s (35 million) to 2024 (1 million).",
+"stem": "",
+"figs": [
+[
+"e25c3_3_2.jpg",
+"Diagram 3.2: UK biodiversity loss"
+]
+],
+"pts": [
+"(34 ÷ 35) × 100 (1)",
+"97% (97.1%, 97.14%) (1)"
+],
+"ms": "1 for working, 1 for the answer.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3bii",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(b)(ii)",
+"m": 1,
+"type": "short",
+"text": "Give one limitation of the data given in Diagram 3.2.",
+"stem": "",
+"figs": [
+[
+"e25c3_3_2.jpg",
+"Diagram 3.2: UK biodiversity loss"
+]
+],
+"pts": [
+"Not all have dates or timescales (1)",
+"Numbers not given for all species; only percentages (1)",
+"No locations (1)",
+"Different years for different species (1); limited range of species (1)"
+],
+"ms": "1 mark.",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3c",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(c)",
+"m": 6,
+"type": "levels",
+"text": "Explain why the redevelopment of brownfield sites can have benefits for urban areas in the UK.",
+"stem": "",
+"figs": [],
+"pts": [
+"Prevents urban sprawl and building on greenfield sites",
+"Reduces out-migration; creates or keeps jobs; increases the tax base",
+"Removes contamination and improves the environment",
+"Housing and services on the site",
+"Better looks; preserves culture and heritage",
+"Mixed-use, walkable, well-connected communities"
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Detailed, with clear chains of reasoning; a range of benefits or depth on one."
+],
+[
+"2",
+"3–4",
+"Some elaboration; more than one benefit but not detailed."
+],
+[
+"1",
+"1–2",
+"Valid but simple points, no elaboration."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3d",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(d)",
+"m": 3,
+"type": "tick",
+"text": "Study Graph 3.3. Tick three correct statements.",
+"stem": "",
+"figs": [
+[
+"e25c3_3_3.jpg",
+"Graph 3.3: Electric car charging points in England, July 2022 to July 2023"
+]
+],
+"pts": [
+"More fast than rapid and ultra-rapid combined in July 2023 (1)",
+"All speeds increased (1)",
+"Rapid had the slowest rate of increase (1)"
+],
+"ms": "These answers only.",
+"lv": null,
+"opts": [
+"In July 2023 there were more fast speed charging points than rapid and ultra-rapid combined.",
+"The fast speed charging device is the least common device to be installed.",
+"Only slow speed charging devices are increasing in number.",
+"All speeds of charging device have increased from July 2022 to July 2023.",
+"Over 45 000 fast speed charging devices were installed between January 2023 and July 2023.",
+"Rapid speed charging devices have shown the slowest rate of increase between July 2022 to July 2023."
+],
+"ans": [
+0,
+3,
+5
+],
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3e",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(e)",
+"m": 6,
+"type": "levels",
+"text": "Explain why population increase can create challenges to sustainable urban living in the UK.",
+"stem": "",
+"figs": [],
+"pts": [
+"Stress on transport, water, sewage and waste systems",
+"Housing shortages",
+"Air pollution and congestion",
+"Loss of green space and well-being",
+"Overcrowding, health and social tensions",
+"Pressure on healthcare and schools; loss of community cohesion"
+],
+"ms": "",
+"lv": [
+[
+"3",
+"5–6",
+"Detailed, with clear chains of reasoning; a range of challenges or depth on one."
+],
+[
+"2",
+"3–4",
+"Some elaboration; more than one challenge but not detailed."
+],
+[
+"1",
+"1–2",
+"Valid but simple points, no elaboration."
+]
+],
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3f",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(f)",
+"m": 4,
+"type": "short",
+"text": "Study Diagram 3.4. Describe two changes in people's visits to green spaces from 2009 to 2019. Use evidence.",
+"stem": "",
+"figs": [
+[
+"e25c3_3_4.jpg",
+"Diagram 3.4: Visits to green spaces in the UK, 2009–2019"
+]
+],
+"pts": [
+"Average distance fell (1) by 1.9 miles, 6.8 to 4.9 (1)",
+"Visits under 3 hours rose (1) by 7%, 79% to 86% (1)",
+"Least change in visits reached on foot (1): 61% to 64% (1)",
+"Visits to green spaces in towns and cities rose (1), 41% to 52% (1)"
+],
+"ms": "1 per change plus 1 for data (2+2).",
+"lv": null,
+"opts": null,
+"ans": null,
+"spag": false,
+"note": ""
+},
+{
+"id": "e25-c3-3g",
+"c": 3,
+"th": "fw",
+"year": 2025,
+"num": "3(g)",
+"m": 12,
+"type": "levels",
+"text": "Evaluate which of these three strategies is the best to make UK urban environments sustainable: 1. Using local resources 2. Improving transport systems 3. Managing green spaces. Use the Resource Folder, the question paper and your wider understanding.",
+"stem": "",
+"figs": [
+[
+"e25c3_rf.jpg",
+"Resource Folder page 2: Three strategies for sustainable UK urban areas"
+]
+],
+"pts": [
+"Use evidence from the whole paper: urban food potential (Map 3.1), biodiversity loss (Diagram 3.2), charging points (Graph 3.3), green-space visits (Diagram 3.4).",
+"Weigh environmental, social and economic sides of sustainability for each strategy.",
+"Reach a clear judgement on which is best, and say why the others are less effective."
+],
+"ms": "",
+"lv": [
+[
+"4",
+"10–12",
+"Comprehensive evaluation with sophisticated reasoning, a range of evidence from the folder and paper, and a judgement that fully justifies why one strategy meets most aspects of sustainability."
+],
+[
+"3",
+"7–9",
+"Detailed evaluation with relevant reasoning, some evidence, and a judgement justified in detail."
+],
+[
+"2",
+"4–6",
+"Basic evaluation with some elaboration, occasional evidence, and a decision about one aspect of sustainability."
+],
+[
+"1",
+"1–3",
+"A simple, unsupported decision with mostly accurate information."
+]
+],
+"opts": null,
+"ans": null,
+"spag": true,
+"note": "Plus up to 4 marks for spelling, punctuation, grammar and specialist terms (high 4, intermediate 2–3, threshold 1)."
+}
+]
