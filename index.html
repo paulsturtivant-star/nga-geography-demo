@@ -79,14 +79,10 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .timeline li::before{content:"";position:absolute;left:-8px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--c)}
 .timeline b{font-family:"Barlow Condensed",sans-serif;font-size:19px;margin-right:6px}
 /* flashcards */
-.fcwrap{max-width:720px;margin:18px auto 0}
-.fc{background:var(--panel);border:1px solid var(--rule);border-top:6px solid var(--c,var(--brand));border-radius:12px;padding:22px 24px;min-height:230px}
-.fc .q{font-size:22px;line-height:1.4;margin:6px 0 16px}
 .opts{display:grid;gap:8px}
 .opt{text-align:left;border:2px solid var(--rule);background:var(--bg);border-radius:9px;padding:10px 14px;cursor:pointer;font-family:Literata,Georgia,serif;font-size:16.5px}
 .opt.right{border-color:var(--g);background:color-mix(in srgb,var(--g) 14%,var(--panel))}
 .opt.wrong{border-color:var(--r);background:color-mix(in srgb,var(--r) 12%,var(--panel))}
-.fcstats{display:flex;gap:14px;justify-content:center;margin-top:12px;font:500 16px/1.2 "Barlow Condensed",sans-serif;color:var(--muted)}
 /* exam */
 .qlist{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px}
 .qitem{background:var(--panel);border:1px solid var(--rule);border-left:6px solid var(--c);border-radius:10px;padding:16px 18px}
@@ -113,6 +109,47 @@ a.card:hover{border-color:var(--c,var(--brand))}
 #lb{position:fixed;inset:0;z-index:90;background:rgba(20,12,34,.88);display:flex;flex-direction:column;align-items:flex-end;padding:12px;gap:8px}
 #lb .lbin{flex:1;width:100%;overflow:auto;display:flex;justify-content:center}
 #lb img{max-width:none;width:min(100%,1100px);height:auto;align-self:flex-start;background:#fff;border-radius:6px}
+.fcpick{background:var(--panel);border:1px solid var(--rule);border-left:6px solid var(--brand);border-radius:8px;padding:14px 18px 10px;margin:16px 0 18px}
+.fcpick h3{font-size:24px;margin:0 0 6px}
+.fcrow{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--rule)}
+.fcrow:first-of-type{border-top:0}
+#fcopts{border-top:1px solid var(--rule)}
+.fcl{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;color:var(--ink)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:0}
+.seg button{font-family:"Barlow Condensed",sans-serif;min-height:40px;border:1px solid var(--rule);background:var(--panel);padding:6px 14px;border-radius:999px;cursor:pointer;font-size:17px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.seg button span{font-weight:500;opacity:.75;font-size:15px;margin-left:4px}
+.fg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fcsel{min-height:46px;font-size:17px;font-weight:600;border:2px solid var(--brand);border-radius:6px;background:var(--panel);padding:4px 8px;width:100%;max-width:560px}
+@media(max-width:620px){.fcrow{grid-template-columns:1fr}}
+.fcgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start}
+@media(max-width:860px){.fcgrid{grid-template-columns:1fr}}
+.fcc{background:var(--panel);border:1px solid var(--rule);border-top:6px solid var(--c);border-radius:10px;padding:clamp(18px,3vw,30px);min-height:340px;display:flex;flex-direction:column;box-shadow:0 14px 34px -24px rgba(0,0,0,.45)}
+.fcc .ctop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.boxdots{display:inline-flex;gap:4px;align-items:center}
+.boxdots i{width:10px;height:10px;border-radius:50%;background:var(--soft);border:1px solid var(--rule)}
+.boxdots i.on{background:var(--c);border-color:var(--c)}
+.fcc h2{font-family:Literata,Georgia,serif;font-weight:600;font-size:clamp(21px,2.6vw,27px);line-height:1.35;margin:18px 0 6px}
+.reveal{margin-top:14px;padding-top:14px;border-top:2px dashed var(--rule)}
+.alist{margin:0;padding-left:22px;font-size:17px}.alist li{margin:4px 0}
+.alead{margin:0 0 4px;font-weight:600}
+.fcc .acts{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.rate{flex:1 1 120px;min-height:52px;border-radius:8px;border:2px solid;cursor:pointer;font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700;background:var(--panel);line-height:1.1}
+.rate small{display:block;font-weight:500;font-size:13.5px;opacity:.8}
+.rate.no{border-color:var(--r);color:var(--r)}.rate.mid{border-color:var(--a);color:light-dark(#8a6200,var(--a))}.rate.yes{border-color:var(--g);color:var(--g)}
+.fcc .opts{margin:14px 0 0}
+.fcc .opt{display:flex;gap:10px;align-items:flex-start}
+.opt b{font-family:"Barlow Condensed",sans-serif;font-size:19px;line-height:1.3}
+.opt .ol{display:block}.opt .ol ul{margin:0;padding-left:18px}
+.keys{font-size:13px;color:var(--muted);margin:10px 0 0}
+.keys kbd{font-family:inherit;border:1px solid var(--rule);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--panel)}
+.side{display:grid;gap:12px}
+.side .panel p{margin:6px 0 0;font-size:14.5px}
+.statrow{display:grid;grid-template-columns:14px 1fr auto;gap:8px;align-items:center;font-size:14.5px;margin-top:6px}
+.statrow i{width:12px;height:12px;border-radius:3px}
+.sess{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;line-height:1}
+.sess small{font-size:15px;font-weight:500;color:var(--muted);margin-left:4px}
+.empty{padding:30px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--rule);border-radius:6px}
 /* RAG */
 .ragth{margin-top:20px}
 .ragth h3{font-size:24px;color:var(--c)}
@@ -256,41 +293,13 @@ const CASES={
 };
 
 /* ---------- Flashcards: q, a, three wrong answers, deck ---------- */
-const FC=[
- ["nottingham","Which river runs along the southern edge of Nottingham?","River Trent",["River Severn","River Thames","River Derwent"]],
- ["nottingham","Which industry made Nottingham famous in the 1800s?","Lace and textiles",["Shipbuilding","Steel making","Car manufacturing"]],
- ["nottingham","What happened to Broad Marsh shopping centre in 2020?","It closed after its owner collapsed, and the site is being redeveloped",["It was extended with a new cinema","It became a university campus","It was flooded by the River Trent"]],
- ["nottingham","What is Trent Basin an example of?","Sustainable, low-carbon housing on old industrial land",["A new out-of-town retail park","A flood relief reservoir","A conservation area for wildlife only"]],
- ["nottingham","When did the Nottingham Express Transit (NET) tram first open?","2004",["1994","2010","2018"]],
- ["nottingham","What is studentification?","When a large student population changes the housing and services of an area",["Building new schools in rural areas","Moving universities out of city centres","Students commuting from villages"]],
- ["nottingham","What has the Lace Market area become after regeneration?","A mix of flats, bars, offices and a creative quarter",["A large industrial estate","A park and ride site","A shopping mall"]],
- ["nottingham","Which is an example of deindustrialisation in Nottingham?","The Players tobacco factory closing in 2016",["The tram opening in 2004","Students moving to Lenton","The universities expanding"]],
- ["rio","Roughly how many people live in the city of Rio de Janeiro?","About 6.2 million",["About 600,000","About 20 million","About 60 million"]],
- ["rio","What is a favela?","An informal settlement, often built on hillsides by residents themselves",["A gated community for wealthy residents","A government tower block","A beach resort"]],
- ["rio","Which part of Brazil have many migrants to Rio come from?","The poorer north-east",["The Amazon rainforest only","Argentina","The far south"]],
- ["rio","What did the Favela-Bairro project provide?","Roads, water, sewers and community services in favelas",["New houses in a different city","Free flights for residents","Shopping centres on the beach"]],
- ["rio","Which major sporting events did Rio host in 2014 and 2016?","The World Cup final and the Olympic Games",["The Commonwealth Games","The Rugby World Cup","The Tour de France"]],
- ["rio","What are the UPPs in Rio?","Police Pacification Units set up to reduce gang control of favelas",["Urban planning permits","Underground public pipes","University places for the poor"]],
- ["rio","Which body of water near Rio suffers from serious pollution?","Guanabara Bay",["Lake Victoria","The Caribbean Sea","The Gulf of Mexico"]],
- ["nigeria","What is Nigeria's capital city?","Abuja",["Lagos","Kano","Accra"]],
- ["nigeria","Which product earns most of Nigeria's export income?","Oil",["Cocoa","Coffee","Diamonds"]],
- ["nigeria","Where is most of Nigeria's oil found?","The Niger Delta",["The Sahel","Lake Chad","The Jos Plateau"]],
- ["nigeria","What is Nollywood?","Nigeria's film industry, one of the largest in the world",["A national park","An oil company","A Lagos football club"]],
- ["nigeria","Which TNC is most linked with oil spills in the Niger Delta?","Shell",["Nestlé","Toyota","Primark"]],
- ["nigeria","When did Nigeria gain independence from Britain?","1960",["1918","1947","1994"]],
- ["nigeria","What does a low HDI tell us about Nigeria?","Life expectancy, education and income are lower than in richer countries",["Nigeria has a small population","Nigeria has no natural resources","Nigeria is an island"]],
- ["themes","What three things make up the Human Development Index (HDI)?","Life expectancy, education and income",["Birth rate, death rate and GDP","Literacy, internet use and car ownership","Population, area and density"]],
- ["themes","What happens at a destructive plate margin?","An oceanic plate sinks beneath a continental plate",["Two plates move apart","Two plates slide past each other","Plates do not move"]],
- ["themes","Which river landform forms when a meander is cut off?","An ox-bow lake",["A waterfall","A spit","A delta"]],
- ["themes","What is counter-urbanisation?","People moving out of cities to rural areas",["People moving into cities","Building on brownfield sites","Cities merging together"]]
-];
-const DECKS=[["all","All cards"],["nottingham","Nottingham"],["rio","Rio de Janeiro"],["nigeria","Nigeria"],["themes","Key ideas"]];
+
 
 /* ---------- Past questions: loaded from questions.json (Eduqas papers supplied by the department) ---------- */
 let QS=[];
 const CNAME={1:"Component 1",2:"Component 2",3:"Component 3"};
 /* ---------- state ---------- */
-let rag=store.get("rag",{}), fcS=store.get("fc",{}), qS=store.get("q2",{});
+let rag=store.get("rag",{}), fc=store.get("fc2",{}), qS=store.get("q2",{});
 function ragCount(t){const it=THEMES[t].rag;let r=0,a=0,g=0;it.forEach((_,i)=>{const v=rag[t+"|"+i];if(v=="r")r++;else if(v=="a")a++;else if(v=="g")g++;});return{r,a,g,n:it.length}}
 function meter(c){const p=x=>(100*x/c.n)+"%";return `<div class="meter"><i style="width:${p(c.g)};background:var(--g)"></i><i style="width:${p(c.a)};background:var(--a)"></i><i style="width:${p(c.r)};background:var(--r)"></i></div><div class="mt">${c.g} green · ${c.a} amber · ${c.r} red${c.n-c.r-c.a-c.g?` · ${c.n-c.r-c.a-c.g} to rate`:""}</div>`}
 
@@ -315,26 +324,123 @@ function caseView(k){const C=CASES[k];
  <div class="panel"><h3>${k=="nottingham"?"How it has changed":k=="rio"?"Challenges":"Development"}</h3><ul>${C.change.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div class="panel"><h3>${k=="nigeria"?"Aid, trade and challenges":"Responses and regeneration"}</h3><ul>${C.regen.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div class="panel"><h3>Timeline</h3><ul class="timeline">${C.time.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")}</ul></div></div>
- <div class="row" style="margin-top:16px"><a class="btn" href="#cards" onclick="fs.deck='${k}'">Flashcards for ${C.name}</a><a class="btn ghost" href="#exam">Practice questions</a></div>
+ <div class="row" style="margin-top:16px"><a class="btn" href="#cards" onclick="fs.t='${C.th}';fs.sub='all'">Flashcards for ${C.name}</a><a class="btn ghost" href="#exam">Practice questions</a></div>
  <div class="note">In the finished site each case study would also get an interactive story map, like the ones on the A-level site.</div></section>`}
 
 function cases(){return `<section class="band"><p class="kick">Case studies</p><h2 class="big">Places you need to know</h2><p class="lede">Each case study has key facts, a timeline and the detail examiners look for.</p>
  <div class="grid">${Object.entries(CASES).map(([k,C])=>`<a class="card cs" href="#cs-${k}" style="--c:var(${C.c})"><div class="row">${PIN}<span class="tag">${THEMES[C.th].n} · ${THEMES[C.th].name}</span></div><h3>${C.name}</h3><p>${C.sub}</p></a>`).join("")}</div></section>`}
 
-/* flashcards with a simple Leitner box: wrong → box 0, right → box+1; lower boxes come up more often */
-const fs={deck:"all",cur:null,picked:null,opts:[]};
-function pool(){return FC.map((c,i)=>({c,i})).filter(x=>fs.deck=="all"||x.c[0]==fs.deck)}
-function pick(){const p=pool();const w=p.map(x=>1/Math.pow(2,(fcS[x.i]||0)));let s=w.reduce((a,b)=>a+b,0)*Math.random();for(let j=0;j<p.length;j++){s-=w[j];if(s<=0&&p[j].i!==fs.last)return p[j].i}return p[Math.floor(Math.random()*p.length)].i}
-function nextCard(){fs.cur=pick();fs.last=fs.cur;fs.picked=null;const c=FC[fs.cur];fs.opts=[c[2],...c[3]].sort(()=>Math.random()-.5)}
-function cards(){if(fs.cur===null||(fs.deck!="all"&&FC[fs.cur][0]!=fs.deck))nextCard();const c=FC[fs.cur];const col=c[0]=="themes"?"--brand":"var("+CASES[c[0]].c+")";
- const p=pool(),sec=p.filter(x=>(fcS[x.i]||0)>=3).length,lrn=p.filter(x=>fcS[x.i]!==undefined&&(fcS[x.i]||0)<3).length;
- return `<section class="band"><p class="kick">Flashcards</p><h2 class="big">Test yourself</h2><p class="lede">Cards you get wrong come back sooner. Cards you know well appear less often.</p>
- <div class="row" style="margin-top:14px">${DECKS.map(([k,n])=>`<button class="chip" aria-pressed="${fs.deck==k}" onclick="fs.deck='${k}';fs.cur=null;render()">${n}</button>`).join("")}</div>
- <div class="fcwrap"><div class="fc" style="--c:${c[0]=="themes"?"var(--brand)":col}"><span class="tag cond" style="color:${c[0]=="themes"?"var(--brand)":col};font-weight:600">${DECKS.find(d=>d[0]==c[0])[1]}</span>
- <p class="q">${esc(c[1])}</p><div class="opts">${fs.opts.map((o,i)=>{let cl="";if(fs.picked!==null){if(o==c[2])cl="right";else if(i==fs.picked)cl="wrong"}return `<button class="opt ${cl}" onclick="choose(${i})" ${fs.picked!==null?"disabled":""}>${esc(o)}</button>`}).join("")}</div>
- ${fs.picked!==null?`<div class="row" style="margin-top:14px;justify-content:space-between"><b class="cond" style="font-size:20px;color:var(${fs.opts[fs.picked]==c[2]?"--g":"--r"})">${fs.opts[fs.picked]==c[2]?"Correct":"Not quite"}</b><button class="btn" onclick="nextCard();render()">Next card</button></div>`:""}</div>
- <div class="fcstats"><span>${p.length} cards</span><span>${lrn} learning</span><span>${sec} secure</span></div></div></section>`}
-function choose(i){if(fs.picked!==null)return;fs.picked=i;const c=FC[fs.cur];fcS[fs.cur]=fs.opts[i]==c[2]?Math.min((fcS[fs.cur]||0)+1,5):0;store.set("fc",fcS);fcN++;store.set("fcn",fcN);badgeCheck();render()}
+/* flashcards: spaced repetition by Leitner boxes (same system as the MV16 site) */
+let FC=null;
+const fcStep=store.get("fcstep",{});   // theme -> number of cards answered so far
+const GAP=[3,7,16,35,80,180];          // cards until a card in each box comes round again
+const fs={t:"t2",mode:"flip",order:"order",sub:"all",weak:false,cur:null,flipped:false,picked:null,recent:[],seen:0,right:0};
+fs.mode=store.get("fcmode","flip"); fs.order=store.get("fcorder","order");
+const FCT=()=>Object.keys(THEMES);
+function fcSave(){store.set("fc2",fc);store.set("fcstep",fcStep);badgeCheck()}
+function band(c){const s=fc[c.id];if(!s)return "new";return s.b<=1?"learn":s.b<=3?"mid":"secure"}
+function fcPool(){return (FC[fs.t]||[]).filter(c=>(fs.sub==="all"||c.s===fs.sub)&&(!fs.weak||band(c)!=="secure"))}
+function fcPick(){
+ const pool=fcPool();if(!pool.length)return null;
+ const step=fcStep[fs.t]||0,avoid=new Set(fs.recent.slice(-Math.min(3,pool.length-1)));
+ const ok=pool.filter(c=>!avoid.has(c.id)),cand=ok.length?ok:pool;
+ const seen=cand.filter(c=>fc[c.id]),fresh=cand.filter(c=>!fc[c.id]);
+ const due=seen.filter(c=>fc[c.id].due<=step),rnd=fs.order==="random";
+ if(due.length){due.sort((a,b)=>(fc[a.id].due-fc[b.id].due)+(rnd?(Math.random()-.5)*2:0));return due[0]}
+ const learning=seen.filter(c=>fc[c.id].b<=1).length;
+ if(fresh.length&&learning<8)return rnd?fresh[Math.floor(Math.random()*fresh.length)]:fresh[0];
+ if(seen.length){seen.sort((a,b)=>fc[a.id].due-fc[b.id].due);return seen[0]}
+ return rnd?fresh[Math.floor(Math.random()*fresh.length)]:fresh[0]}
+function fcRate(g){ // 0 not yet, 1 nearly, 2 got it
+ const c=fs.cur,step=(fcStep[fs.t]||0)+1;fcStep[fs.t]=step;
+ const s=fc[c.id]||{b:-1,n:0,r:0};
+ if(g===2)s.b=s.b<0?2:Math.min(5,s.b+1);else if(g===1)s.b=Math.max(0,s.b);else s.b=0;
+ s.n++;if(g===2)s.r++;s.due=step+GAP[s.b];fc[c.id]=s;fcN++;store.set("fcn",fcN);fcSave();
+ fs.seen++;if(g===2)fs.right++;fs.recent.push(c.id);if(fs.recent.length>10)fs.recent.shift();fcNext()}
+function ansHTML(a){const lines=a.split("\n").map(x=>x.replace(/^\s*•\s*/,"").trim()).filter(Boolean);
+ let lead="";if(lines.length>1&&/:$/.test(lines[0]))lead=`<p class="alead">${esc(lines.shift())}</p>`;
+ if(!lead&&lines.length===1)return `<p style="margin:0">${esc(lines[0])}</p>`;
+ return lead+`<ul class="alist">${lines.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fcNext(){fs.cur=fcPick();fs.flipped=false;fs.picked=null;
+ if(fs.cur){const w=shuffle(fs.cur.w.slice()).slice(0,3);fs.opts=shuffle([{t:fs.cur.a,ok:true},...w.map(t=>({t,ok:false}))])}
+ renderCard();renderFcSide()}
+function renderCard(){const box=$("#fccard");if(!box)return;const c=fs.cur;box.style.setProperty("--c","var("+THEMES[fs.t].c+")");
+ if(!c){box.innerHTML=`<div class="fcc"><h2>Nothing to revise here.</h2><p class="small">${fs.weak?"Every card in this section is secure. Turn off “Only cards I’m not secure on” to keep them topped up.":"Pick another section."}</p></div>`;return}
+ const s=fc[c.id],b=s?s.b:-1;
+ const dots=`<span class="boxdots" title="Box ${b+1} of 6" aria-label="Box ${b+1} of 6">${[0,1,2,3,4,5].map(i=>`<i class="${i<=b?"on":""}"></i>`).join("")}</span>`;
+ let h=`<div class="fcc" aria-live="polite"><div class="ctop"><span>${esc(c.s)}</span>${s?dots:"<span>New card</span>"}</div><h2>${esc(c.q)}</h2>`;
+ if(fs.mode==="flip"){
+  if(!fs.flipped)h+=`<p class="small">Answer it in your head, out loud or on paper first.</p><div class="acts"><button class="btn" type="button" id="fcflip" style="flex:1">Show the answer</button></div><p class="keys"><kbd>Space</kbd> to flip</p>`;
+  else h+=`<div class="reveal">${ansHTML(c.a)}</div><div class="acts">
+   <button class="rate no" type="button" data-g="0">Not yet<small>See it again soon</small></button>
+   <button class="rate mid" type="button" data-g="1">Nearly<small>Same box</small></button>
+   <button class="rate yes" type="button" data-g="2">Got it<small>See it less often</small></button></div>
+   <p class="keys"><kbd>1</kbd> not yet · <kbd>2</kbd> nearly · <kbd>3</kbd> got it</p>`;
+ }else{const p=fs.picked;
+  h+=`<div class="opts">${fs.opts.map((o,i)=>`<button type="button" class="opt ${p!==null?(o.ok?"right":(i===p?"wrong":"")):""}" data-i="${i}" ${p!==null?"disabled":""}><b>${"ABCD"[i]}</b><span class="ol">${ansHTML(o.t)}</span></button>`).join("")}</div>`;
+  if(p!==null){const ok=fs.opts[p].ok;
+   h+=`<p class="small" style="margin:4px 0 0"><b style="color:${ok?"var(--g)":"var(--r)"}">${ok?"Correct.":"Not quite."}</b> ${ok?"This card moves up a box.":"This card goes back to box 1, so you'll see it again soon."}</p><div class="acts"><button class="btn" type="button" id="fcgo" style="flex:1">Next card</button></div><p class="keys"><kbd>Enter</kbd> for the next card</p>`;
+  }else h+=`<p class="keys"><kbd>1</kbd>–<kbd>4</kbd> to choose</p>`}
+ box.innerHTML=h+"</div>";
+ const f=$("#fcflip");if(f)f.onclick=()=>{fs.flipped=true;renderCard();box.querySelector(".rate.yes").focus({preventScroll:true})};
+ box.querySelectorAll(".rate").forEach(r=>r.onclick=()=>fcRate(+r.dataset.g));
+ box.querySelectorAll(".opt").forEach(o=>o.onclick=()=>fcChoose(+o.dataset.i));
+ const g=$("#fcgo");if(g){g.onclick=()=>fcRate(fs.opts[fs.picked].ok?2:0);g.focus({preventScroll:true})}}
+function fcChoose(i){if(fs.picked!==null)return;fs.picked=i;renderCard()}
+function renderFcSide(){if(!$("#fcsess"))return;
+ $("#fcsess").innerHTML=fs.seen?`${fs.right}/${fs.seen}<small>right</small>`:`0<small>cards so far</small>`;
+ const all=FC[fs.t]||[],n={new:0,learn:0,mid:0,secure:0};all.forEach(c=>n[band(c)]++);
+ const tot=all.length||1,p=x=>(100*x/tot).toFixed(1)+"%";
+ $("#fcmeter").innerHTML=`<i style="width:${p(n.learn)};background:var(--r)"></i><i style="width:${p(n.mid)};background:var(--a)"></i><i style="width:${p(n.secure)};background:var(--g)"></i>`;
+ $("#fcstats").innerHTML=[["Secure (boxes 5–6)","var(--g)",n.secure],["Getting there (boxes 3–4)","var(--a)",n.mid],["Learning (boxes 1–2)","var(--r)",n.learn],["Not seen yet","var(--soft)",n.new]].map(([l,c,v])=>`<div class="statrow"><i style="background:${c};border:1px solid var(--rule)"></i><span>${l}</span><b>${v}</b></div>`).join("")}
+function cards(){return `<section class="band"><p class="kick">Flashcards</p><h2 class="big">Flashcards</h2>
+ <p class="lede">Read the question, say or write your answer, then check. Cards you get right come round less and less often; cards you miss come straight back within a few goes. Your progress saves on this device only.</p>
+ <div class="fcpick"><h3>Choose your cards</h3>
+  <div class="fcrow"><span class="fcl">Theme</span><div class="seg" id="fctopic" role="group" aria-label="Theme"></div></div>
+  <div id="fcopts">
+   <div class="fcrow"><label class="fcl" for="fcsub">Section</label><select id="fcsub" class="fcsel"></select></div>
+   <div class="fcrow"><span class="fcl">Order</span><div class="fg" id="fcorder" role="group" aria-label="Order"></div></div>
+   <div class="fcrow"><span class="fcl">Mode</span><div class="fg" id="fcmode" role="group" aria-label="Mode"></div></div>
+   <div class="fcrow"><span class="fcl">Filter</span><div class="fg"><button class="chip" type="button" id="fcweak" aria-pressed="false">Only cards I'm not secure on</button></div></div>
+  </div></div>
+ <div id="fcwrap"><div class="fcgrid"><div id="fccard"></div>
+  <aside class="side">
+   <div class="panel"><h3>This session</h3><div class="sess" id="fcsess"></div></div>
+   <div class="panel"><h3>Your deck</h3><div class="meter" id="fcmeter" style="height:12px"></div><div id="fcstats"></div></div>
+   <div class="panel"><h3>How it works</h3>
+    <p>Every card sits in one of six boxes. <b>Got it</b> moves it up a box, and each box comes round less often than the one before. <b>Not yet</b> sends it back to box 1, so you see it again in a few cards. <b>Nearly</b> keeps it where it is.</p>
+    <p>New cards only appear once the ones you're learning are under control.</p>
+    <p><button class="btn sm ghost" type="button" id="fcreset">Reset this theme</button></p></div>
+  </aside></div></div>
+ <div id="fcnone" hidden><p class="empty">Flashcards for this theme are coming soon.</p></div>
+ <p class="small" style="margin-top:14px">Sample cards for the mock-up. The full deck will come from the department's spreadsheets or the Eduqas spec.</p></section>`}
+function renderCards(){const tp=$("#fctopic");if(!tp)return;
+ tp.innerHTML=FCT().map(t=>`<button type="button" data-t="${t}" aria-pressed="${fs.t===t}">${THEMES[t].name}<span>${FC&&FC[t]?FC[t].length:"soon"}</span></button>`).join("");
+ tp.querySelectorAll("button").forEach(b=>b.onclick=()=>{fs.t=b.dataset.t;fs.sub="all";fs.recent=[];fs.seen=fs.right=0;renderCards()});
+ if(!FC){$("#fccard").innerHTML='<p class="empty">Loading flashcards…</p>';return}
+ const deck=FC[fs.t];$("#fcwrap").hidden=!deck;$("#fcopts").hidden=!deck;$("#fcnone").hidden=!!deck;if(!deck)return;
+ $("#fcorder").innerHTML=[["order","In order"],["random","Shuffled"]].map(([k,l])=>`<button class="chip" type="button" data-o="${k}" aria-pressed="${fs.order===k}">${l}</button>`).join("");
+ $("#fcorder").querySelectorAll("button").forEach(b=>b.onclick=()=>{fs.order=b.dataset.o;store.set("fcorder",fs.order);fs.recent=[];renderCards()});
+ $("#fcmode").innerHTML=[["flip","Flip and rate"],["mcq","Multiple choice"]].map(([k,l])=>`<button class="chip" type="button" data-m="${k}" aria-pressed="${fs.mode===k}">${l}</button>`).join("");
+ $("#fcmode").querySelectorAll("button").forEach(b=>b.onclick=()=>{fs.mode=b.dataset.m;store.set("fcmode",fs.mode);renderCards()});
+ const subs=[...new Map(deck.map(c=>[c.s,c.sn])).entries()].sort((x,y)=>x[1].localeCompare(y[1],undefined,{numeric:true}));
+ $("#fcsub").innerHTML=`<option value="all">All sections (${deck.length})</option>`+subs.map(([s])=>`<option value="${esc(s)}" ${fs.sub===s?"selected":""}>${esc(s)} (${deck.filter(c=>c.s===s).length})</option>`).join("");
+ $("#fcsub").onchange=e=>{fs.sub=e.target.value;fs.recent=[];fcNext()};
+ const wk=$("#fcweak");wk.setAttribute("aria-pressed",String(fs.weak));wk.onclick=()=>{fs.weak=!fs.weak;wk.setAttribute("aria-pressed",String(fs.weak));fcNext()};
+ $("#fcreset").onclick=e=>{const b=e.currentTarget;
+  if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="Tap again to reset";setTimeout(()=>{b.dataset.sure="";b.textContent="Reset this theme"},3000);return}
+  (FC[fs.t]||[]).forEach(c=>delete fc[c.id]);delete fcStep[fs.t];fcSave();fs.seen=fs.right=0;fs.recent=[];b.dataset.sure="";b.textContent="Reset this theme";fcNext()};
+ fcNext()}
+document.addEventListener("keydown",e=>{
+ if(!$("#fccard")||!fs.cur||e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;
+ if(fs.mode==="flip"){
+  if(!fs.flipped&&(e.key===" "||e.key==="Enter")){e.preventDefault();fs.flipped=true;renderCard()}
+  else if(fs.flipped&&"123".includes(e.key)&&e.key.length===1){e.preventDefault();fcRate(+e.key-1)}
+ }else{
+  if(fs.picked===null&&"1234".includes(e.key)&&e.key.length===1){e.preventDefault();fcChoose(+e.key-1)}
+  else if(fs.picked!==null&&e.key==="Enter"&&document.activeElement.id!=="fcgo"){e.preventDefault();fcRate(fs.opts[fs.picked].ok?2:0)}
+ }});
 
 /* exam practice */
 let qFilter="all", qComp="all", qOpen=null;
@@ -417,7 +523,7 @@ function renderStudyTime(){const box=$("#studytime");if(!box)return;
 const BTIER={1:["#e3a566","#a7652b","Bronze"],2:["#e4ecf3","#8fa3b6","Silver"],3:["#ffd866","#d49a12","Gold"],4:["#d9c6ff","#7b4fc4","Legend"]};
 let fcN=store.get("fcn",0);
 function qDone(){return Object.values(qS).filter(x=>x&&(x.self!==undefined||x.chk||((x.a||"").trim().length>=20))).length}
-function bStats(){const st={q:qDone(),f:fcN,s:Object.values(fcS).filter(v=>v>=3).length,r:Object.values(rag).filter(Boolean).length,t:Math.floor(stTime.s/60),d:bStreak(store.get("days",[])),rt:0,rg:0};
+function bStats(){const st={q:qDone(),f:fcN,s:Object.values(fc).filter(x=>x&&x.b>=4).length,r:Object.values(rag).filter(Boolean).length,t:Math.floor(stTime.s/60),d:bStreak(store.get("days",[])),rt:0,rg:0};
  Object.keys(THEMES).forEach(t=>{const c=ragCount(t);if(c.r+c.a+c.g===c.n)st.rt++;if(c.g===c.n)st.rg++});return st}
 function bStreak(days){let best=0,run=0,prev=null;[...days].sort().forEach(d=>{const t=Date.parse(d);run=(prev!==null&&t-prev===864e5)?run+1:1;prev=t;best=Math.max(best,run)});return best}
 const BGROUPS=[
@@ -473,8 +579,9 @@ function render(){const h=(location.hash||"#home").slice(1);let html,tab=h;
  if(THEMES[h]){html=theme(h);tab=h=="fw"?"fieldwork":"home"}
  else if(h.startsWith("cs-")&&CASES[h.slice(3)]){html=caseView(h.slice(3));tab="cases"}
  else html=({cases,cards,exam,rag:ragView,fieldwork:()=>theme("fw")}[h]||home)();
- $("#app").innerHTML=html;renderStudyTime();renderBadges();document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.getAttribute("href")=="#"+tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")})}
+ $("#app").innerHTML=html;renderStudyTime();renderBadges();renderCards();document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.getAttribute("href")=="#"+tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")})}
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});badgeCheck(true);render();
+fetch("flashcards.json").then(r=>r.json()).then(d=>{FC=d;renderCards()}).catch(()=>{});
 fetch("questions.json").then(r=>r.json()).then(d=>{QS=d;render()}).catch(()=>{});
 </script>
 </body>

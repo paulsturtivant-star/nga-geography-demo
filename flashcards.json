@@ -1,0 +1,324 @@
+{
+"t2": [
+{
+"id": "t2-1",
+"q": "Which river runs along the southern edge of Nottingham?",
+"a": "River Trent",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"River Severn",
+"River Thames",
+"River Derwent"
+]
+},
+{
+"id": "t2-2",
+"q": "Which industry made Nottingham famous in the 1800s?",
+"a": "Lace and textiles",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"Shipbuilding",
+"Steel making",
+"Car manufacturing"
+]
+},
+{
+"id": "t2-3",
+"q": "What happened to Broad Marsh shopping centre in 2020?",
+"a": "It closed after its owner collapsed, and the site is being redeveloped",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"It was extended with a new cinema",
+"It became a university campus",
+"It was flooded by the River Trent"
+]
+},
+{
+"id": "t2-4",
+"q": "What is Trent Basin an example of?",
+"a": "Sustainable, low-carbon housing on old industrial land",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"A new out-of-town retail park",
+"A flood relief reservoir",
+"A conservation area for wildlife only"
+]
+},
+{
+"id": "t2-5",
+"q": "When did the Nottingham Express Transit (NET) tram first open?",
+"a": "2004",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"1994",
+"2010",
+"2018"
+]
+},
+{
+"id": "t2-6",
+"q": "What is studentification?",
+"a": "When a large student population changes the housing and services of an area",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"Building new schools in rural areas",
+"Moving universities out of city centres",
+"Students commuting from villages"
+]
+},
+{
+"id": "t2-7",
+"q": "What has the Lace Market area become after regeneration?",
+"a": "A mix of flats, bars, offices and a creative quarter",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"A large industrial estate",
+"A park and ride site",
+"A shopping mall"
+]
+},
+{
+"id": "t2-8",
+"q": "Which is an example of deindustrialisation in Nottingham?",
+"a": "The Players tobacco factory closing in 2016",
+"s": "2.2 Population and urban change in the UK: Nottingham",
+"sn": "2.2",
+"w": [
+"The tram opening in 2004",
+"Students moving to Lenton",
+"The universities expanding"
+]
+},
+{
+"id": "t2-9",
+"q": "Roughly how many people live in the city of Rio de Janeiro?",
+"a": "About 6.2 million",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"About 600,000",
+"About 20 million",
+"About 60 million"
+]
+},
+{
+"id": "t2-10",
+"q": "What is a favela?",
+"a": "An informal settlement, often built on hillsides by residents themselves",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"A gated community for wealthy residents",
+"A government tower block",
+"A beach resort"
+]
+},
+{
+"id": "t2-11",
+"q": "Which part of Brazil have many migrants to Rio come from?",
+"a": "The poorer north-east",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"The Amazon rainforest only",
+"Argentina",
+"The far south"
+]
+},
+{
+"id": "t2-12",
+"q": "What did the Favela-Bairro project provide?",
+"a": "Roads, water, sewers and community services in favelas",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"New houses in a different city",
+"Free flights for residents",
+"Shopping centres on the beach"
+]
+},
+{
+"id": "t2-13",
+"q": "Which major sporting events did Rio host in 2014 and 2016?",
+"a": "The World Cup final and the Olympic Games",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"The Commonwealth Games",
+"The Rugby World Cup",
+"The Tour de France"
+]
+},
+{
+"id": "t2-14",
+"q": "What are the UPPs in Rio?",
+"a": "Police Pacification Units set up to reduce gang control of favelas",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"Urban planning permits",
+"Underground public pipes",
+"University places for the poor"
+]
+},
+{
+"id": "t2-15",
+"q": "Which body of water near Rio suffers from serious pollution?",
+"a": "Guanabara Bay",
+"s": "2.3 Urban issues in global cities: Rio de Janeiro",
+"sn": "2.3",
+"w": [
+"Lake Victoria",
+"The Caribbean Sea",
+"The Gulf of Mexico"
+]
+},
+{
+"id": "t2-16",
+"q": "What is counter-urbanisation?",
+"a": "People moving out of cities to rural areas",
+"s": "2.1 The urban–rural continuum",
+"sn": "2.1",
+"w": [
+"People moving into cities",
+"Building on brownfield sites",
+"Cities merging together"
+]
+}
+],
+"t7": [
+{
+"id": "t7-1",
+"q": "What is Nigeria's capital city?",
+"a": "Abuja",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"Lagos",
+"Kano",
+"Accra"
+]
+},
+{
+"id": "t7-2",
+"q": "Which product earns most of Nigeria's export income?",
+"a": "Oil",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"Cocoa",
+"Coffee",
+"Diamonds"
+]
+},
+{
+"id": "t7-3",
+"q": "Where is most of Nigeria's oil found?",
+"a": "The Niger Delta",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"The Sahel",
+"Lake Chad",
+"The Jos Plateau"
+]
+},
+{
+"id": "t7-4",
+"q": "What is Nollywood?",
+"a": "Nigeria's film industry, one of the largest in the world",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"A national park",
+"An oil company",
+"A Lagos football club"
+]
+},
+{
+"id": "t7-5",
+"q": "Which TNC is most linked with oil spills in the Niger Delta?",
+"a": "Shell",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"Nestlé",
+"Toyota",
+"Primark"
+]
+},
+{
+"id": "t7-6",
+"q": "When did Nigeria gain independence from Britain?",
+"a": "1960",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"1918",
+"1947",
+"1994"
+]
+},
+{
+"id": "t7-7",
+"q": "What does a low HDI tell us about Nigeria?",
+"a": "Life expectancy, education and income are lower than in richer countries",
+"s": "7.2 Uneven social development: Nigeria",
+"sn": "7.2",
+"w": [
+"Nigeria has a small population",
+"Nigeria has no natural resources",
+"Nigeria is an island"
+]
+}
+],
+"t6": [
+{
+"id": "t6-1",
+"q": "What three things make up the Human Development Index (HDI)?",
+"a": "Life expectancy, education and income",
+"s": "6.1 Measuring global inequalities",
+"sn": "6.1",
+"w": [
+"Birth rate, death rate and GDP",
+"Literacy, internet use and car ownership",
+"Population, area and density"
+]
+}
+],
+"t3": [
+{
+"id": "t3-1",
+"q": "What happens at a destructive plate margin?",
+"a": "An oceanic plate sinks beneath a continental plate",
+"s": "3.1 Tectonic processes and landforms",
+"sn": "3.1",
+"w": [
+"Two plates move apart",
+"Two plates slide past each other",
+"Plates do not move"
+]
+}
+],
+"t1": [
+{
+"id": "t1-1",
+"q": "Which river landform forms when a meander is cut off?",
+"a": "An ox-bow lake",
+"s": "1.2 Landform process and change",
+"sn": "1.2",
+"w": [
+"A waterfall",
+"A spit",
+"A delta"
+]
+}
+]
+}
