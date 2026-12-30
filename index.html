@@ -296,8 +296,7 @@ function meter(c){const p=x=>(100*x/c.n)+"%";return `<div class="meter"><i style
 
 /* ---------- views ---------- */
 function home(){
- return `<section class="band"><p class="kick">Your revision hub</p><h2 class="big">Everything for GCSE Geography, in one place</h2>
- <p class="lede">Pick a theme to see its case studies, checklist and practice questions. Your ratings and flashcard progress stay on this device.</p><div class="hub"><div id="studytime"></div><div id="badges"></div></div></section>
+ return `<section class="band"><div class="hub" style="margin-top:0"><div id="studytime"></div><div id="badges"></div></div></section>
  ${COMPS.map(([n,name,ts])=>`<section class="comp"><h3>${n} · ${name}</h3>${ts.length>1?`<p class="mt" style="margin:8px 0 -6px">Two core themes, plus one of the two options</p>`:""}<div class="grid">${ts.map(t=>{const T=THEMES[t];return `<a class="card" href="#${t}" style="--c:var(${T.c})"><span class="tag">${T.n}</span><h3>${T.name}</h3><p>${T.d}</p>${meter(ragCount(t))}</a>`}).join("")}</div></section>`).join("")}
  <section class="comp"><h3>Case studies</h3><div class="grid">${Object.entries(CASES).map(([k,C])=>`<a class="card cs" href="#cs-${k}" style="--c:var(${C.c})"><div class="row">${PIN}<span class="tag">${THEMES[C.th].n}</span></div><h3>${C.name}</h3><p>${C.sub}</p></a>`).join("")}</div></section>`}
 
