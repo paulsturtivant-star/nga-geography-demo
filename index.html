@@ -228,6 +228,8 @@ a.card:hover{border-color:var(--c,var(--brand))}
 .hub{display:grid;gap:0;margin-top:18px}
 footer{max-width:1180px;margin:0 auto;padding:20px max(4vw,14px) 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--rule)}
 @media(max-width:640px){.marks{float:none;display:inline-block;margin:0 0 6px}}
+.storycta{display:flex;align-items:stretch;margin:18px 0;border-radius:14px;overflow:hidden;background:var(--brand);color:#fff;text-decoration:none}
+.storycta img{width:min(34%,260px);object-fit:cover;min-height:130px}.storycta span{padding:18px 20px;align-self:center}.storycta b{display:block;font:700 clamp(23px,3.4vw,31px)/1.1 "Barlow Condensed",sans-serif}.storycta i{display:block;font-style:normal;margin-top:7px;font-size:16px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -272,20 +274,20 @@ const THEMES={
 
 /* ---------- Case studies ---------- */
 const CASES={
- nottingham:{name:"Nottingham",sub:"A UK city: change, decline and regeneration",th:"t2",c:"--t2",
+ nottingham:{name:"Nottingham",pic:"sat_nottingham.jpg",spec:"2.1.1 and 2.2.1 to 2.2.3",sub:"A UK city: population, new homes and a changing high street",th:"t2",c:"--t2",
    facts:[["≈ 324,000","people in the city (2021 Census)"],["River Trent","runs along the city's southern edge"],["2 universities","University of Nottingham and Nottingham Trent"],["2004","NET tram opened; extended in 2015"]],
    why:["Grew in the 1800s on lace, textiles and coal from the Nottinghamshire coalfield","Famous employers: Raleigh bicycles, Boots and John Player tobacco","Central location with good road and rail links to London and the north"],
    change:["Deindustrialisation: lace and textiles declined; Raleigh moved production away in the 2000s and the Players factory closed in 2016","Growth of services, retail, health and the universities","A large student population changes areas such as Lenton (studentification)"],
    regen:["Lace Market: old lace warehouses turned into flats, bars and a creative quarter","Broad Marsh: the shopping centre closed after its owner collapsed in 2020; the site is being rebuilt with new green space","Trent Basin: low-carbon homes on old riverside industrial land, with a shared community battery","NET tram: cuts car journeys and links the suburbs to the centre"],
    time:[["1800s","Lace and textile boom"],["2003","Raleigh ends frame-making in the city"],["2004","NET tram opens"],["2015","Tram extended to Clifton and Toton"],["2016","Players tobacco factory closes"],["2020","Broad Marsh centre closes"]]},
- rio:{name:"Rio de Janeiro",sub:"A global city in an emerging country: growth and inequality",th:"t2",c:"--t2",
-   facts:[["≈ 6.2 million","people in the city (2022 census)"],["≈ 1 in 5","residents lived in favelas (2010 census)"],["2014 · 2016","World Cup final and Olympic Games"],["Brazil","an emerging economy in South America"]],
+ rio:{name:"Rio de Janeiro",pic:"sat_rio.jpg",spec:"2.3.1 to 2.3.3, plus 6.2.1",sub:"A global city in a newly industrialised country: growth and inequality",th:"t2",c:"--t2",
+   facts:[["≈ 6.2 million","people in the city (2022 census)"],["21%","of residents live in favelas (2022 census)"],["2014 · 2016","World Cup final and Olympic Games"],["Brazil","a newly industrialised country (NIC)"]],
    why:["Rural–urban migration, especially from the poorer north-east of Brazil","Pull factors: jobs in the port, industry, tourism and services","Natural increase from a young population"],
    change:["Favelas built on steep hillsides with poor sanitation and landslide risk","Traffic congestion and air pollution","Water pollution in Guanabara Bay","Crime linked to drug gangs; inequality between favelas and rich areas such as Copacabana"],
    regen:["Favela-Bairro (from 1994): roads, water, sewers and community centres in favelas","Police Pacification Units (UPPs, from 2008) to reduce gang control","Porto Maravilha: regeneration of the old port area for the Olympics","Self-help housing: residents improving their own homes over time"],
    time:[["1960","Capital moves from Rio to Brasília"],["1994","Favela-Bairro project begins"],["2008","First Police Pacification Unit"],["2014","World Cup final at the Maracanã"],["2016","Olympic Games"]]},
- nigeria:{name:"Nigeria",sub:"A sub-Saharan African country: social development, health and oil",th:"t7",c:"--t7",
-   facts:[["220 million +","people: Africa's most populous country"],["≈ 0.55","Human Development Index (low)"],["Oil","most of Nigeria's export earnings"],["Lagos","largest city; Abuja is the capital"]],
+ nigeria:{name:"Nigeria",pic:"sat_lagos.jpg",spec:"7.1.1, 7.2.1 and 7.2.2",sub:"A sub-Saharan African country: social development, health and oil",th:"t7",c:"--t7",
+   facts:[["237 million","people (UN, 2025): Africa's most populous country"],["≈ 0.55","Human Development Index (low)"],["Oil","most of Nigeria's export earnings"],["Lagos","largest city; Abuja is the capital"]],
    why:["Former British colony, independent since 1960","Rich in oil in the Niger Delta, but wealth is unevenly shared","Fast-growing population and a young age structure"],
    change:["2014: GDP rebasing made Nigeria Africa's largest economy at the time","Growth of services, telecoms and Nollywood, one of the world's largest film industries","TNCs such as Shell and Unilever bring jobs and tax, but also oil spills and profits leaving the country"],
    regen:["Aid: international and NGO projects in health, such as malaria nets and vaccination","Trade links with China, the EU and the USA","Challenges: corruption, insecurity in the north-east, and pollution in the Niger Delta"],
@@ -319,13 +321,13 @@ function theme(t){const T=THEMES[t];const cs=(T.cs||[]);const qn=QS.filter(q=>q.
 
 function caseView(k){const C=CASES[k];
  return `<section class="band" style="--c:var(${C.c})"><p class="kick" style="color:var(${C.c})">Case study · ${THEMES[C.th].n}</p><h2 class="big">${C.name}</h2><p class="lede">${C.sub}</p>
+ <a class="storycta" href="stories/${k}.html"><img src="stories/img/${C.pic}" alt="" loading="lazy"><span><b>Open the ${C.name} story map</b><i>A map that moves as you scroll, with photographs and graphs. Every part is matched to the specification: ${C.spec}.</i></span></a>
  <div class="facts">${C.facts.map(f=>`<div class="fact"><b>${f[0]}</b><span>${f[1]}</span></div>`).join("")}</div>
  <div class="cols"><div class="panel"><h3>Context</h3><ul>${C.why.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div class="panel"><h3>${k=="nottingham"?"How it has changed":k=="rio"?"Challenges":"Development"}</h3><ul>${C.change.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div class="panel"><h3>${k=="nigeria"?"Aid, trade and challenges":"Responses and regeneration"}</h3><ul>${C.regen.map(x=>`<li>${x}</li>`).join("")}</ul></div>
  <div class="panel"><h3>Timeline</h3><ul class="timeline">${C.time.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join("")}</ul></div></div>
- <div class="row" style="margin-top:16px"><a class="btn" href="#cards" onclick="fs.t='${C.th}';fs.sub='all'">Flashcards for ${C.name}</a><a class="btn ghost" href="#exam">Practice questions</a></div>
- <div class="note">In the finished site each case study would also get an interactive story map, like the ones on the A-level site.</div></section>`}
+ <div class="row" style="margin-top:16px"><a class="btn" href="#cards" onclick="fs.t='${C.th}';fs.sub='all'">Flashcards for ${C.name}</a><a class="btn ghost" href="#exam">Practice questions</a></div></section>`}
 
 function cases(){return `<section class="band"><p class="kick">Case studies</p><h2 class="big">Places you need to know</h2><p class="lede">Each case study has key facts, a timeline and the detail examiners look for.</p>
  <div class="grid">${Object.entries(CASES).map(([k,C])=>`<a class="card cs" href="#cs-${k}" style="--c:var(${C.c})"><div class="row">${PIN}<span class="tag">${THEMES[C.th].n} · ${THEMES[C.th].name}</span></div><h3>${C.name}</h3><p>${C.sub}</p></a>`).join("")}</div></section>`}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nottingham story map · NGA Geography</title>
+<meta name="claude:search" content="A scrolling GCSE geography story map about a UK city: population change, sustainable communities, a brownfield and a greenfield housing site, and changing retail. A map follows the text, with photographs, graphs, a before and after satellite slider and practice questions.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<meta name="theme-color" content="#8357a3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="story.css">
+</head>
+<body>
+<div class="top"><a class="back" href="../index.html#cs-nottingham" aria-label="Back to the revision site"><img src="../brand/pin.png" alt="" width="30" height="32"><span>Back to site</span></a><select id="jump" aria-label="Go to a section"></select><button id="board" type="button" title="Bigger text for the whiteboard. Arrow keys move between sections.">Board mode</button><div class="bar"></div></div>
+<header class="hero" style="background-image:url(img/sat_nottingham.jpg)"><div><p class="k">Eduqas GCSE Geography A · Core Theme 2 · Key Ideas 2.1 and 2.2</p><h1>Nottingham</h1><p>One UK city, and the three things you need it for: how its population is changing, how to build new homes on brownfield and greenfield land, and why its high street looks so different.</p><small>Nottingham and the River Trent from space, 30 April 2026. Contains modified Copernicus Sentinel data.</small></div></header>
+<div class="wrap"><main class="story">
+<section class="spec" id="spec"><h2>What this covers in the specification</h2>
+<p>Nottingham is your UK town or city for <b>Key Idea 2.2</b>, and it gives you examples for 2.1. Tap any purple label to read what the specification asks for.</p>
+<table><tr><th>Spec</th><th>What you must know</th><th>Go to</th></tr>
+<tr><td>2.1.1</td><td>Urban-rural links, sphere of influence, counter-urbanisation, commuting</td><td><a href="#links">Links</a></td></tr>
+<tr><td>2.2.1</td><td>Causes and consequences of population change; ageing; the need for new housing</td><td><a href="#population">Population</a></td></tr>
+<tr><td>2.2.2</td><td>Sustainable communities and Egan's wheel</td><td><a href="#egan">Egan's wheel</a></td></tr>
+<tr><td>2.2.2</td><td>Issues in one brownfield context</td><td><a href="#brownfield">Trent Basin</a></td></tr>
+<tr><td>2.2.2</td><td>Issues in one greenfield context</td><td><a href="#greenfield">Fairham</a></td></tr>
+<tr><td>2.2.3</td><td>Why retailing is changing; out-of-town and internet shopping</td><td><a href="#retail">Retail</a></td></tr>
+<tr><td>2.2.3</td><td>A study of high street change</td><td><a href="#highstreet">Broad Marsh</a></td></tr></table>
+<p class="gap"><b>Don't use Nottingham as your global city.</b> It isn't on the exam board's list of global cities. For 2.3 you need one city in a high income country, such as London, and one in a newly industrialised or low income country, such as <a href="rio.html">Rio de Janeiro</a>.</p></section>
+
+<section class="ch" id="place" data-view="52.945,-1.17,11.5" data-layers="sat boundary" data-label="Nottingham city boundary (purple)" data-pins="square">
+<h2>Where is Nottingham?</h2>
+<div class="tags"><button class="tag" data-spec="2.1.1">2.1.1 The urban-rural continuum</button></div>
+<p>Nottingham is a city in the East Midlands of England, on the River Trent. It grew fast in the 1800s on lace, textiles and coal. Later its big employers were Boots (medicines), Raleigh (bicycles) and John Player (cigarettes).</p>
+<p>Look at the purple line on the map. The city council's area is small, but the built-up area carries on past it into places such as Beeston, West Bridgford and Arnold. There is no sharp edge between town and country. That is what the <dfn>urban-rural continuum</dfn> means.</p>
+<div class="stats"><div><b>323,700</b><span>people in the city (2021 Census)</span></div><div><b>+5.9%</b><span>growth since 2011</span></div><div><b>1 in 7</b><span>residents is a full-time university student</span></div></div>
+</section>
+
+<section class="ch" id="links" data-view="52.955,-1.19,11" data-layers="map boundary tram" data-label="The tram network (orange) reaches beyond the city boundary (purple)" data-pins="qmc hucknall toton cliftonsouth square">
+<h2>How the city and its countryside are linked</h2>
+<div class="tags"><button class="tag" data-spec="2.1.1">2.1.1 Urban and rural links</button></div>
+<p>A city's <dfn>sphere of influence</dfn> is the area it serves. Nottingham city centre is the main shopping and leisure centre for an urban area of up to two million people. The Queen's Medical Centre treats patients from across the East Midlands, because small towns and villages can't support a hospital with that many specialists.</p>
+<p><b>Counter-urbanisation:</b> the city gains young adults but loses families with children, who move out to the surrounding districts. Many still travel in for work, which adds to rush-hour traffic.</p>
+<p><b>Managing commuting:</b> Nottingham Express Transit trams opened in 2004 and were extended in 2015 to Clifton South and Toton Lane. Drivers can leave the car at a park and ride stop on the edge of the city and finish the trip by tram.</p>
+
+<details class="think"><summary>Think: why might a village lose its shops even when more people move in?</summary><div>Many of the new residents are commuters. They shop near work, in supermarkets or online, so village shops still lose custom. More people does not always mean more services.</div></details></section>
+
+<section class="ch" id="population" data-view="52.955,-1.15,12" data-layers="map boundary" data-label="323,700 people lived in the city in 2021" data-pins="unipark trentuni">
+<h2>Why is Nottingham's population changing?</h2>
+<div class="tags"><button class="tag" data-spec="2.2.1">2.2.1 Population change in the UK</button></div>
+<p>The city grew by about 18,000 people between 2011 and 2021. There were three main causes.</p>
+<ul><li><b>Migration into the UK:</b> the share of residents born in England fell from 78.4% to 73.8%. The largest groups born abroad were from Pakistan (2.8%) and Poland (2.7%). People came for work, study and to join family.</li>
+<li><b>Migration within the UK:</b> two universities bring in thousands of 18 to 24 year olds each year.</li>
+<li><b><dfn>Natural increase</dfn>:</b> a young population has more births than deaths. Even so, the share of under-fives fell from 6.5% to 5.5%, as birth rates drop across the UK.</li></ul>
+<div data-chart="age"></div>
+<h3>An ageing UK, but a young city</h3>
+<p>Across England, 18.4% of people were 65 or over in 2021 and the <dfn>median age</dfn> was 40. In Nottingham it was 31. But the city's 50 to 64 age group grew by over 7,000 in ten years, so ageing is coming here too.</p>
+<div class="two"><div><h4>Costs of an ageing population</h4><p>More demand for health and social care, more spent on pensions, and fewer workers paying tax for each retired person.</p></div><div><h4>Benefits</h4><p>Older people volunteer, look after grandchildren, spend money locally and pass on skills. This is sometimes called the "grey pound".</p></div></div>
+<h3>The need for new homes</h3>
+<p>The city's population is projected to reach 356,100 by 2043. More households need more homes. The next question is where to build them.</p></section>
+
+<section class="ch" id="egan" data-view="52.95,-1.15,12.5" data-layers="map boundary tram" data-label="Nottingham" data-pins="square qmc unipark trentbasin">
+<h2>What makes a community sustainable?</h2>
+<div class="tags"><button class="tag" data-spec="2.2.2">2.2.2 Egan's wheel</button></div>
+<p><dfn>Egan's wheel</dfn> shows eight things a <dfn>sustainable community</dfn> needs. A place that misses one is out of balance. Tap each part to see what it means and how it looks in Nottingham.</p>
+<div class="wheel"><svg viewBox="0 0 400 400" role="group" aria-label="Egan's wheel"></svg><div class="out" aria-live="polite"></div></div>
+<details class="think"><summary>Think: which two parts would you put first for a new housing estate?</summary><div>There is no single right answer. A strong response picks two, gives a reason for each, and links them. For example, transport matters first because without it people can't reach jobs (economy) or doctors (services).</div></details></section>
+
+<section class="ch" id="brownfield" data-view="52.9445,-1.1265,15" data-layers="map" data-label="Trent Basin, between the city centre and the river" data-pins="trentbasin wsbridge ladybay">
+<h2>Brownfield: Trent Basin</h2>
+<div class="tags"><button class="tag" data-spec="2.2.2">2.2.2 A brownfield context</button></div>
+<p>A <dfn>brownfield site</dfn> has been built on before. Trent Basin was an inland port. Its first shed opened in 1928, and in 1932 boats carried a record 284,000 tons of cargo such as grain, paper and sugar. Later the docks fell out of use and the land became derelict.</p>
+
+<ul class="tl"><li><b>2010s</b>Blueprint, a company part-owned by the city council, starts to turn the old port into a riverside neighbourhood</li><li><b>2018</b>A 2.1 megawatt community battery is switched on, storing power from solar panels</li><li><b>2026</b>87 more homes approved in April. Waterside Bridge opens on 2 June for walkers and cyclists</li><li><b>Plan</b>About 500 homes in a £100 million scheme; 109 finished by the end of 2026</li></ul>
+<div class="two"><div><h4>What works</h4><ul><li>Reuses derelict land and saves fields</li><li>Close to city centre jobs and services</li><li>Low-energy homes with solar panels</li><li>The bridge links it to West Bridgford on foot and by bike</li></ul></div><div><h4>What is difficult</h4><ul><li>1930s concrete walls, 3 metres high, made building harder</li><li>Next to a large river, so drainage and flood risk need careful design</li><li>Slow: about a decade of work and only 109 homes</li><li>Has needed public money to go ahead</li></ul></div></div>
+</section>
+
+<section class="ch" id="greenfield" data-view="52.893,-1.193,13.25" data-layers="sat fairham tram" data-label="Fairham (orange outline), south of Clifton" data-pins="fairham cliftonsouth">
+<h2>Greenfield: Fairham</h2>
+<div class="tags"><button class="tag" data-spec="2.2.2">2.2.2 A greenfield context</button></div>
+<p>A <dfn>greenfield site</dfn> has not been built on before. Fairham is on former farmland just past the city's southern edge, in the borough of Rushcliffe. Drag the slider to see eight years of change.</p>
+<figure><div class="ba"><img src="img/fairham_2018.jpg" alt="Satellite image from June 2018. Farm fields lie south of the Clifton housing estate." width="1100" height="886"><img class="b" src="img/fairham_2026.jpg" alt="Satellite image from April 2026. White warehouse roofs, new houses and bare building land have replaced fields south of Clifton." width="1100" height="886"><span>2018</span><span>2026</span></div><input class="barange" type="range" min="0" max="100" value="50" aria-label="Slide between 2018 and 2026"><figcaption>Fields south of Clifton on 29 June 2018, and the same place on 30 April 2026. Look for the white warehouse roofs, the first houses and the bare earth. <span class="cr">Contains modified Copernicus Sentinel data.</span></figcaption></figure>
+<div class="stats"><div><b>3,000</b><span>homes planned</span></div><div><b>606 acres</b><span>(245 hectares) of land</span></div><div><b>2,000+</b><span>jobs planned</span></div><div><b>200 acres</b><span>of parkland and open space</span></div></div>
+<p>Outline permission was granted in 2018 and work began in 2020. The first 333-home phase includes 165 <dfn>affordable homes</dfn>. The plan also has a primary school, shops, a health centre and a business park.</p>
+<div class="two"><div><h4>For</h4><ul><li>Room for thousands of homes in one place</li><li>Clear, open land is simpler to build on</li><li>Next to the tram terminus and the A453 to the M1</li><li>The first 500 residents are offered free tram passes</li></ul></div><div><h4>Against</h4><ul><li>Farmland and habitat are lost for good</li><li><dfn>Urban sprawl</dfn>: the city spreads towards its villages</li><li>Villagers fear it will be "dominated by warehousing"</li><li>Worries about school places before new ones open</li></ul></div></div>
+<details class="think"><summary>Decide: should Nottingham build on brownfield land first?</summary><div><b>Yes, because</b> it cleans up derelict land, protects farmland and puts people near jobs. <b>But</b> compare the numbers: 109 homes finished at Trent Basin, and 3,000 planned at Fairham. Brownfield land alone may not give the city enough homes. A top answer reaches a judgement, such as "brownfield first, with greenfield where there is already a tram line".</div></details></section>
+
+<section class="ch" id="retail" data-view="52.975,-1.215,11.75" data-layers="map boundary" data-label="The city centre and Giltbrook, near junction 26 of the M1" data-pins="victoria giltbrook">
+<h2>Why is shopping changing?</h2>
+<div class="tags"><button class="tag" data-spec="2.2.3">2.2.3 Changes in retailing</button></div>
+<div data-chart="online"></div>
+<ul><li><b>Technological:</b> phones and fast delivery make online shopping easy. It jumped during the 2020 and 2021 lockdowns and never went back to its old level.</li>
+<li><b>Economic:</b> city centre shops pay high rents and business rates. Online sellers can use cheap warehouses.</li>
+<li><b>Cultural:</b> people now go to town to eat, drink and be entertained as much as to buy things.</li></ul>
+<h3>Out of town: Giltbrook Retail Park</h3>
+<p>Giltbrook was built next to IKEA in 2008. It is 5 miles north-west of the city centre and about 2 miles from junction 26 of the M1. It has 198,000 square feet of shops and about 6 million visits a year.</p>
+<div class="two"><div><h4>Benefits</h4><p>Large stores under one roof, easy parking, close to the motorway, and jobs for people living nearby.</p></div><div><h4>Costs</h4><p>Draws trade from the city centre and nearby town centres, adds car traffic, and is harder to reach without a car.</p></div></div>
+</section>
+
+<section class="ch" id="highstreet" data-view="52.9525,-1.1485,15" data-layers="map tram" data-label="Nottingham city centre" data-pins="broadmarsh listergate square victoria lace">
+<h2>High street change: Broad Marsh</h2>
+<div class="tags"><button class="tag" data-spec="2.2.3">2.2.3 A study of high street change</button></div>
+<p>For 45 years a covered shopping centre stood between the railway station and the Old Market Square. Its story shows how fast a high street can change.</p>
+<ul class="tl"><li><b>1975</b>Broadmarsh shopping centre opens</li><li><b>2019</b>Work starts to rebuild it</li><li><b>2020</b>Its owner, intu, collapses during the pandemic. The partly demolished centre closes</li><li><b>2025</b>Homes England buys the site</li><li><b>2026</b>In November the search starts for a developer to build about 1,000 homes, 20,000 square metres of shops, offices and community space, and up to 2,000 jobs</li></ul>
+
+<div data-chart="vacancy"></div>
+<p>Big names left too. Debenhams on the Old Market Square closed in 2021 and was still empty at the end of 2026. In summer 2021, 13% of city centre units were vacant.</p>
+<h3>How the centre is adapting</h3>
+<ul><li><b>Fewer shops, more homes:</b> people living in the centre use it all day, not just in shop hours.</li><li><b>Green space:</b> the Green Heart park sits where part of the shopping centre was.</li><li><b>Services:</b> an NHS diagnostic centre is due to open on Lister Gate in 2027, with up to 140,000 tests a year.</li><li><b>Things to do:</b> independent shops, cafés and bars fill the old lace warehouses of Hockley and the Lace Market.</li></ul>
+
+<details class="think"><summary>Think: is high street change always bad?</summary><div>Losing shops costs jobs and can make a street feel neglected. But homes, health services and green space bring people in for new reasons. The best answers say who gains and who loses. Someone who relied on a cheap local shop may see it very differently from someone buying a new flat.</div></details></section>
+
+<section class="ch" id="review" data-view="52.945,-1.17,11.25" data-layers="sat boundary" data-label="Nottingham" data-pins="trentbasin fairham broadmarsh giltbrook">
+<h2>Check what you know</h2>
+<div class="tags"><button class="tag" data-spec="2.2.1">2.2.1</button><button class="tag" data-spec="2.2.2">2.2.2</button><button class="tag" data-spec="2.2.3">2.2.3</button></div>
+<p>These practice questions are written in the style of the exam. They are not from past papers.</p>
+<div class="q"><b class="mk">4 marks</b>Describe two consequences of the UK's ageing population.<details class="more"><summary>What to include</summary><p>Two different consequences, each developed. For example: more older people need hospital and social care, <b>so</b> the government spends more on the NHS. Fewer people are of working age, <b>so</b> less income tax is collected.</p></details></div>
+<div class="q"><b class="mk">6 marks</b>Explain why creating sustainable communities on a brownfield site can be a challenge. Use a city you have studied.<details class="more"><summary>What to include</summary><p>Name Trent Basin. Explain the difficult ground and old concrete walls, the need to manage drainage beside the Trent, the slow pace (109 homes finished so far) and the need for public funding. Link each to Egan's wheel, such as housing or environment.</p></details></div>
+<div class="q"><b class="mk">8 marks</b>"New homes in the UK should only be built on brownfield land." How far do you agree?<details class="more"><summary>What to include</summary><p>Evidence for: Trent Basin reuses derelict land near the centre and has low-energy homes. Evidence against: Fairham can provide 3,000 homes, a school and jobs in one place, beside the tram. Weigh the loss of farmland against the need for homes, then finish with a clear judgement.</p></details></div>
+<h3>How confident are you?</h3><p>Your ratings also appear in My checklist on this device.</p><div id="rag"></div>
+<p><a href="../index.html#exam">Go to past exam questions</a> · <a href="../index.html#cards">Go to flashcards</a></p>
+<details class="more"><summary>Key terms</summary><ul id="gloss"></ul></details></section>
+</main><div class="mapcol"><div id="map" role="region" aria-label="Map"></div><div class="mapkey" id="mapkey" hidden></div><div class="maplabel" id="maplabel"></div></div></div>
+<footer><h2>Sources</h2><ul><li><a href="https://www.ons.gov.uk/visualisations/censusareachanges/E06000018">ONS: How life has changed in Nottingham, Census 2021</a></li>
+<li><a href="https://insight.nottinghamcity.gov.uk/themes/health-and-wellbeing/joint-strategic-needs-assessment/general-resources/demography-and-social-environmental-context-chapter-2023/">Nottingham Insight: demography chapter 2023</a></li>
+<li><a href="https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi">ONS: internet sales as a percentage of total retail sales</a></li>
+<li><a href="https://www.nottinghamcity.gov.uk/media/khrod2rn/city-centre-retail-vacancy-survey-2016.pdf">Nottingham City Council: retail vacancy survey 2016</a> and <a href="https://www.local.gov.uk/case-studies/addressing-retail-vacancies-nottingham-city-centre">Local Government Association case study, 2022</a></li>
+<li>Trent Basin: <a href="https://www.nottshistory.org.uk/articles/sneinton/sm102_32-34.htm">Sneinton Magazine</a>, <a href="https://www.bwbconsulting.com/case-study/trent-basin/">BWB</a>, <a href="https://bdaily.co.uk/articles/2026/04/28/plans-approved-for-trent-basin-expansion">Bdaily, April 2026</a>, <a href="https://westbridgfordwire.com/12-major-nottingham-developments-2027/">West Bridgford Wire, December 2026</a>, <a href="https://www.gov.uk/government/case-studies/cleaner-power-and-lower-bills-making-community-energy-work">Innovate UK</a></li>
+<li>Fairham: <a href="https://clowes.co.uk/project/fairham/">Clowes Developments</a>, <a href="https://bdcmagazine.com/2024/11/vistry-group-celebrates-completion-of-first-homes-at-fairham-nottingham/">BDC Magazine, 2024</a>, <a href="https://www.inkl.com/news/what-residents-really-think-of-huge-new-800m-3-000-home-neighbourhood-near-clifton">residents' views</a></li>
+<li>Broad Marsh: <a href="https://www.gov.uk/government/news/homes-england-launches-next-phase-of-broad-marsh-transformation-to-deliver-1000-homes-and-2000-jobs">Homes England, November 2026</a>, <a href="https://westbridgfordwire.com/how-nottingham-city-centre-changed-in-2026-and-what-comes-next/">West Bridgford Wire, December 2026</a>. Giltbrook: <a href="https://completelyretail.co.uk/scheme/3562">Completely Retail</a></li></ul><p>Maps: Natural Earth (public domain); © OpenStreetMap contributors and Overture Maps Foundation (ODbL); contains modified Copernicus Sentinel data. Photo credits are under each picture. Other case studies: <a href="rio.html">Rio de Janeiro</a> · <a href="nigeria.html">Nigeria</a>.</p></footer>
+<div class="boardnav"><button id="prev" type="button">Back</button><button id="next" type="button">Next</button></div>
+<div id="pop" role="status" hidden></div>
+<script src="vendor/leaflet.js"></script>
+<script>
+window.STORY={start:[52.945,-1.17,10.5],focus:[],cityMap:'data/map_nottingham.json',sat:{src:'img/sat_nottingham.jpg',bounds:[[52.855,-1.32],[53.03,-1.03]]},
+pins:{square:{n:'Old Market Square',at:[52.9534,-1.1499],t:'The heart of the city centre.',d:'left'},qmc:{n:"Queen's Medical Centre",at:[52.9436,-1.1859],t:'A major hospital serving the East Midlands.',d:'left'},hucknall:{n:'Hucknall',at:[53.0384,-1.1957],t:'Northern end of the tram, outside the city boundary.'},toton:{n:'Toton Lane',at:[52.9175,-1.2625],t:'Tram terminus with park and ride.',d:'top'},cliftonsouth:{n:'Clifton South',at:[52.8966,-1.1928],t:'Tram terminus with park and ride. Fairham is next door.'},
+unipark:{n:'University of Nottingham',at:[52.9388,-1.1970],t:'University Park campus.',d:'left'},trentuni:{n:'Nottingham Trent University',at:[52.9580,-1.1525],t:'City campus.',d:'top'},trentbasin:{n:'Trent Basin',at:[52.9446,-1.1241],t:'Former inland port, now a low-energy neighbourhood.',d:'top'},wsbridge:{n:'Waterside Bridge',at:[52.9430,-1.1245],t:'Walking and cycling bridge, 85 metres long, opened 2 June 2026.',d:'right'},ladybay:{n:'Lady Bay Bridge',at:[52.9417,-1.1306],t:'Road bridge over the Trent.',d:'left'},
+fairham:{n:'Fairham',at:[52.8890,-1.1960],t:'3,000 homes planned on former farmland.',d:'left'},victoria:{n:'Victoria Centre',at:[52.9570,-1.1470],t:'The main covered shopping centre.',d:'top'},giltbrook:{n:'Giltbrook Retail Park',at:[53.0026,-1.2823],t:'Out-of-town shopping next to IKEA.',d:'right'},broadmarsh:{n:'Broad Marsh',at:[52.9500,-1.1486],t:'Former shopping centre. About 1,000 homes are planned.',d:'left'},listergate:{n:'Lister Gate',at:[52.9513,-1.1487],t:'NHS diagnostic centre due to open here in 2027.',d:'right'},lace:{n:'Lace Market',at:[52.9520,-1.1435],t:'Old lace warehouses, now homes, bars and small businesses.',d:'right'}},
+charts:{age:{kind:'bars',title:'Nottingham is a young city: over a fifth of people are 16 to 24',sub:'Share of Nottingham residents in each age group. Source: ONS Census 2011 and 2021.',cat:'Age',series:['2011','2021'],unit:'%',left:62,data:[['0–15',18.2,18.3],['16–24',21.8,22.2],['25–34',15.9,15.0],['35–49',18.8,17.7],['50–64',13.7,15.1],['65+',11.6,11.7]]},
+online:{kind:'lines',title:'More than a quarter of UK shopping is now online',sub:'Internet sales as a share of all retail sales in Great Britain, yearly average. Source: ONS.',cat:'Year',series:['Online share'],unit:'%',max:35,ticks:[0,10,20,30],xt:[2007,2011,2015,2020,2025],data:[[2007,3.4],[2008,4.9],[2009,6.2],[2010,7.3],[2011,8.3],[2012,9.3],[2013,10.4],[2014,11.3],[2015,12.5],[2016,14.7],[2017,16.3],[2018,18.0],[2019,19.2],[2020,28.1],[2021,30.7],[2022,26.6],[2023,26.7],[2024,27.1],[2025,27.5]]},
+vacancy:{kind:'bars',title:'Empty shops fell after 2013, then rose a little by 2021',sub:'Share of city centre units that were vacant. Sources: Nottingham City Council surveys (2009 to 2016), LGA (2021). The 2021 survey was done by a different company, so compare with care.',cat:'Survey',val:'Vacant units',unit:'%',left:86,max:20,data:[['Aug 2009',17.6],['Aug 2010',17.0],['Sep 2011',17.1],['Sep 2012',18.1],['Aug 2013',16.7],['Nov 2014',12.9],['Nov 2015',12.2],['May 2016',11.4],['Summer 2021',13]],hi:['Summer 2021','Sep 2012']}},
+egan:[{n:'Governance',s:['Governance'],m:'local people have a say and the place is well run.',x:'surveys, workshops and events ran from November 2025 to January 2026 to ask people what Broad Marsh should become.'},{n:'Transport and connectivity',s:['Transport and','connectivity'],m:'good public transport, walking and cycling routes.',x:'the tram network, and Waterside Bridge for walkers and cyclists.'},{n:'Services',s:['Services'],m:'schools, doctors, shops and other services that everyone can use.',x:"the Queen's Medical Centre, and a new Central Library beside Broad Marsh."},{n:'Environmental',s:['Environment'],m:'places that use less energy, cut waste and protect nature.',x:'solar panels and a shared battery at Trent Basin; 200 acres of open space planned at Fairham.'},{n:'Equity',s:['Equity'],m:'fair for everyone, now and in the future.',x:'165 of the first 333 homes at Fairham are affordable homes.'},{n:'Economy',s:['Economy'],m:'plenty of jobs and thriving businesses.',x:'over 2,000 jobs planned at Fairham and up to 2,000 at Broad Marsh.'},{n:'Housing and the built environment',s:['Housing and','buildings'],m:'good quality homes and buildings that suit different people.',x:'old lace warehouses turned into flats; low-energy houses at Trent Basin.'},{n:'Social and cultural',s:['Social and','cultural'],m:'an active, safe community where people get on and there is plenty to do.',x:'events on the Old Market Square, two theatres, and big sports grounds beside the Trent.'}],
+terms:{'urban-rural continuum':'The gradual change from busy city centre, through suburbs and villages, to remote countryside, with no sharp dividing line.','sphere of influence':'The area around a town or city whose people use its shops, jobs and services.','natural increase':'When there are more births than deaths, so the population grows.','median age':'The middle age: half of the people are younger and half are older.',"egan's wheel":'A diagram, based on the Egan Review of 2004, of eight parts that make a community sustainable.','sustainable community':'A place where people want to live and work, now and in the future, without harming the environment or being unfair to anyone.','brownfield site':'Land that has been built on before, such as an old factory or dock.','greenfield site':'Land that has not been built on before, such as farmland.','affordable homes':'Homes sold or rented for less than the normal market price to people who could not otherwise afford one.','urban sprawl':'The spread of a town or city into the countryside around it.'},
+rag:[['t2|0','How urban and rural areas are linked; counter-urbanisation'],['t2|2','Population change in the UK and the ageing population'],['t2|3','Sustainable communities: brownfield and greenfield'],['t2|4','How and why retailing is changing']],spec:{"2.1.1": "How are urban and rural areas of the UK linked? You need the urban-rural continuum, sphere of influence for retailing and services, counter-urbanisation and its impacts, and patterns of commuting and transport issues.", "2.2.1": "What are the causes and consequences of population change in the UK? You need economic, political and social factors, including birth rates, the ageing population and migration into and within the UK, the consequences of ageing, and the need for new housing.", "2.2.2": "What are some of the contemporary challenges facing UK towns and cities? You need the challenges of creating sustainable urban communities, Egan's wheel, and issues in one brownfield and one greenfield context.", "2.2.3": "How and why is retailing changing in the UK? You need economic, cultural and technological factors, the costs and benefits of out-of-town and internet shopping, and a study of high street change in UK towns or cities."}};
+</script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nigeria story map · NGA Geography</title>
+<meta name="claude:search" content="A scrolling GCSE geography story map about social development in a country in sub-Saharan Africa: birth and death rates, child labour, girls&#x27; education, refugees, infant mortality, malaria and HIV. Shaded maps follow the text, with photographs, graphs and practice questions.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<meta name="theme-color" content="#8357a3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="story.css">
+</head>
+<body>
+<div class="top"><a class="back" href="../index.html#cs-nigeria" aria-label="Back to the revision site"><img src="../brand/pin.png" alt="" width="30" height="32"><span>Back to site</span></a><select id="jump" aria-label="Go to a section"></select><button id="board" type="button" title="Bigger text for the whiteboard. Arrow keys move between sections.">Board mode</button><div class="bar"></div></div>
+<header class="hero" style="background-image:url(img/sat_lagos.jpg)"><div><p class="k">Eduqas GCSE Geography A · Option Theme 7 · Social Development Issues</p><h1>Nigeria</h1><p>Africa's most populous country, and your sub-Saharan Africa case study. Find out how we measure social development, why children's chances differ so much across one country, and what is changing.</p><small>Lagos, Nigeria's largest city, from space, 20 December 2024. Contains modified Copernicus Sentinel data.</small></div></header>
+<div class="wrap"><main class="story">
+<section class="spec" id="spec"><h2>What this covers in the specification</h2>
+<p>Nigeria is on the exam board's list of sub-Saharan African countries for <b>Theme 7</b>. Tap any purple label to read what the specification asks for.</p>
+<table><tr><th>Spec</th><th>What you must know</th><th>Go to</th></tr>
+<tr><td>7.1.1</td><td>Gender and health as measures; the continuum and development gap</td><td><a href="#measure">Measuring</a></td></tr>
+<tr><td>7.2.1</td><td>Changing birth and death rates; population pyramids</td><td><a href="#population">Population</a></td></tr>
+<tr><td>7.2.1</td><td>Reasons for child labour</td><td><a href="#labour">Child labour</a></td></tr>
+<tr><td>7.2.1</td><td>Primary education, especially for girls; local and global action</td><td><a href="#education">Education</a></td></tr>
+<tr><td>7.2.1</td><td>Refugees and asylum seekers, and how the issue is tackled</td><td><a href="#refugees">Refugees</a></td></tr>
+<tr><td>7.2.2</td><td>Reasons for high infant mortality</td><td><a href="#infant">Infant mortality</a></td></tr>
+<tr><td>7.2.2</td><td>Malaria and HIV; local and global action</td><td><a href="#malaria">Malaria</a> and <a href="#hiv">HIV</a></td></tr>
+<tr><td>7.2.2</td><td>Top-down and bottom-up approaches; measuring progress</td><td><a href="#approaches">Approaches</a></td></tr></table>
+<p class="gap"><b>Theme 7 also covers South Asia.</b> Birth and death rates, child labour and education must be known in outline for both regions. <b>For Theme 6</b> you need one low income country and one NIC. Nigeria isn't on either list. Brazil is on the NIC list, and you could use Ethiopia, Kenya or Malawi as the low income country.</p></section>
+
+<section class="ch" id="place" data-view="9.2,8.3,6.25" data-theme="zones" data-label="Nigeria's six zones" data-pins="lagos abuja kano">
+<h2>Where is Nigeria?</h2>
+<div class="tags"><button class="tag" data-spec="7.2.1">7.2.1 One country in sub-Saharan Africa</button></div>
+<p>Nigeria is in West Africa, on the Gulf of Guinea. It was a British colony until 1960. Its people belong to more than 250 ethnic groups. The largest are the Hausa and Fulani in the north, the Yoruba in the south-west and the Igbo in the south-east. About half the population is Muslim, mostly in the north, and about half is Christian, mostly in the south.</p>
+<div class="stats"><div><b>237 million</b><span>people (UN estimate, 2025), the most in Africa</span></div><div><b>36 states</b><span>and a capital territory, in six zones</span></div><div><b>Oil</b><span>is the main export, but few people share the wealth</span></div></div>
+<p>The south has the oil, the ports and Lagos, one of Africa's largest cities. The north is drier and more rural, and conflict has disrupted life in parts of it. Keep that contrast in mind, because it appears on almost every map that follows.</p>
+</section>
+
+<section class="ch" id="measure" data-view="9.2,8.3,6.25" data-theme="u5" data-label="Children who die before their fifth birthday">
+<h2>How do we measure social development?</h2>
+<div class="tags"><button class="tag" data-spec="7.1.1">7.1.1 Measuring social development</button></div>
+<p>Wealth alone doesn't tell you how well people live. <dfn>Social development</dfn> looks at people's lives, using measures of <b>health</b> (such as life expectancy and infant mortality) and <b>gender</b> (such as girls in school or women in parliament).</p>
+<div data-chart="life"></div>
+<div data-chart="imr"></div>
+<p>There is no sharp line between "developed" and "developing". Countries sit along a <dfn>continuum</dfn> and move along it over time. Nigeria's life expectancy has risen since 1990, but the UK's has risen too, so the <dfn>development gap</dfn> is still wide.</p>
+<h3>Averages hide differences</h3>
+<p>Look at the map. In the North West, 140 of every 1,000 children die before they are five. In the South West it is 42. A national average would hide that.</p>
+<h3>Gender</h3>
+<ul><li>57% of Nigerian women can read. In the north far fewer can.</li><li>Over a third of women aged 20 to 24 were married before they were 18.</li><li>Only 4% of members of the lower house of parliament are women. In the UK it is 40%.</li></ul>
+<details class="think"><summary>Think: why might a figure for Nigeria be unreliable?</summary><div>Many births and deaths are never registered, especially in rural areas. The last full census was in 2006. Conflict makes some areas unsafe to survey. So many figures are estimates from surveys of a sample of households.</div></details></section>
+
+<section class="ch" id="population" data-view="9.2,8.3,6.25" data-theme="tfr" data-label="Average number of children per woman">
+<h2>Birth rates, death rates and a young population</h2>
+<div class="tags"><button class="tag" data-spec="7.2.1">7.2.1 Birth and death rates</button></div>
+<div data-chart="bdr"></div>
+<p>Nigeria's <dfn>death rate</dfn> fell first, because of vaccines, medicines and cleaner water. Its <dfn>birth rate</dfn> stayed high until about 2010 and is only now dropping. The gap between the lines is natural increase, which is why the population grows so fast.</p>
+<h3>Why are birth rates high, and why are they falling?</h3>
+<ul><li><b>Social:</b> large families are valued in many communities, and early marriage means more years to have children. Birth rates fall when girls stay longer at school.</li><li><b>Economic:</b> children help on farms and support their parents in old age. In cities children cost more to raise, so families are smaller: 3.9 children per woman, against 5.6 in rural areas.</li><li><b>Political:</b> government spending decides whether clinics, family planning and schools are there to use.</li></ul>
+<h3>What a population pyramid shows</h3>
+<div data-chart="pyr"></div>
+<p>Nigeria's <dfn>population pyramid</dfn> has a wide base, because birth rates are high, and it narrows quickly, because <dfn>life expectancy</dfn> is low. The UK's is more like a column. A country with so many children needs many more schools, clinics and, before long, jobs.</p>
+<p><b>In South Asia</b> the change has gone further. India's birth rate has fallen a long way, so the base of its pyramid is already getting narrower.</p></section>
+
+<section class="ch" id="labour" data-view="9.2,8.3,6.25" data-theme="labour" data-label="Millions of children in child labour, by zone, 2022">
+<h2>Why do children work?</h2>
+<div class="tags"><button class="tag" data-spec="7.2.1">7.2.1 Child labour</button></div>
+<p><dfn>Child labour</dfn> is work that harms a child or keeps them out of school. Helping with chores at home doesn't count. A national survey in 2022 found that <b>39.2%</b> of Nigerian children aged 5 to 17 were in child labour. That is over 24 million children.</p>
+<div data-chart="labour"></div>
+<ul><li><b>Poverty:</b> families need the money, or need help on the farm or stall.</li><li><b>School costs:</b> uniforms, books and travel cost money, even where lessons are free.</li><li><b>Few good schools nearby:</b> if teaching is poor, work can seem more useful.</li><li><b>Conflict:</b> children who lose their home or parents may have to support themselves.</li></ul>
+
+<div class="two"><div><h4>Tackling it in Nigeria</h4><p>The Child Rights Act of 2003 bans work that exploits children. It is hard to enforce, because most child labour is on family farms and in informal jobs. Free school meals give families a reason to choose school.</p></div><div><h4>Tackling it globally</h4><p>UN Sustainable Development Goal 8 set a target to end child labour by 2025. The world missed it. The International Labour Organization sets rules and helps countries to run surveys like this one.</p></div></div></section>
+
+<section class="ch" id="education" data-view="11.2,8.2,6.75" data-theme="zones" data-label="Six northern states where the girls' education project worked" data-pins="kano sokoto katsina zamfara bauchi nigerst">
+<h2>Getting girls into school</h2>
+<div class="tags"><button class="tag" data-spec="7.2.1">7.2.1 Primary and girls' education</button></div>
+<p>UNICEF says 10.2 million Nigerian children of primary age are out of school. Two-thirds of all out-of-school children live in the North East and North West.</p>
+<h3>Why are girls more likely to miss out?</h3>
+<ul><li>Some families with little money pay for sons first.</li><li>Early marriage often ends a girl's education.</li><li>Girls are expected to do more housework and childcare.</li><li>Long walks, few female teachers and no private toilets put parents off.</li><li>Armed groups have attacked schools. In 2014 Boko Haram kidnapped 276 schoolgirls from Chibok.</li></ul>
+
+<h3>Local action: the Girls' Education Project</h3>
+<p>From 2012 to 2022 the Nigerian government, UNICEF and the UK ran a $109 million project in six northern states. Mothers' associations persuaded other parents. Over 23,500 girls were helped by cash payments to their families. Islamic schools added reading and maths, and 67,000 teachers were trained.</p>
+<div data-chart="gep"></div>
+<p>About 1.5 million more girls enrolled.</p>
+<h3>Global action</h3>
+<p>UN Sustainable Development Goal 4 aims for every girl and boy to finish free primary and secondary school by 2030. Goal 5 aims for gender equality. Goals focus attention and money, but they don't build schools by themselves.</p>
+<details class="think"><summary>Think: how does educating girls improve health?</summary><div>Women who have been to school tend to marry later, have fewer children and know more about hygiene, vaccines and nutrition. Their babies are more likely to survive. One change leads to several others, which makes a strong chain of reasoning in an exam answer.</div></details></section>
+
+<section class="ch" id="refugees" data-view="11.6,11.8,5.75" data-theme="plain" data-label="Nigerian refugees in neighbouring countries, summer 2026" data-flows="niger cameroon chad">
+<h2>Refugees: forced to leave</h2>
+<div class="tags"><button class="tag" data-spec="7.2.1">7.2.1 Refugees and asylum seekers</button></div>
+<p>A <dfn>refugee</dfn> has fled their country because of war or persecution. An <dfn>asylum seeker</dfn> has asked another country for protection and is waiting for an answer.</p>
+<p>Since 2009 the armed group Boko Haram, and groups that split from it, have attacked towns and villages in north-east Nigeria. In the north-west, armed gangs raid farms and kidnap people. Poverty, drought and a shrinking Lake Chad make life harder still.</p>
+<div data-chart="ref"></div>
+<p>Most people don't go far. Over 426,000 Nigerian refugees live in the three countries next door. Another 2.3 million are <dfn>internally displaced</dfn>: they have fled their homes but are still in Nigeria.</p>
+
+<p>A much smaller number travel north across the Sahara and try to cross the Mediterranean to Europe. Some are escaping danger and others are looking for work. The journey is run by smugglers, and many people have died on it.</p>
+<div class="two"><div><h4>National governments</h4><p>Cameroon, Niger and Chad host refugees in camps and villages, though they are poor themselves. Italy and other EU states run sea patrols, and also pay for border controls in Africa.</p></div><div><h4>International agreements</h4><p>The 1951 Refugee Convention says refugees must not be sent back to danger. In 2015 European and African leaders met at Valletta and set up a fund for jobs and border control. The UN refugee agency, UNHCR, runs camps and helps people return when it is safe.</p></div></div></section>
+
+<section class="ch" id="infant" data-view="9.2,8.3,6.25" data-theme="imr" data-label="Babies who die before their first birthday">
+<h2>Why do so many babies die?</h2>
+<div class="tags"><button class="tag" data-spec="7.2.2">7.2.2 Infant mortality</button></div>
+<p><dfn>Infant mortality</dfn> is the number of babies who die before their first birthday, for every 1,000 born alive. In Nigeria it is 63. It is highest in the North West, at 76.</p>
+<p class="small">Why does the first graph on this page say 69.8? That is a UN estimate for 2024. This figure comes from a national household survey. Both are right to use, but name your source.</p>
+<ul><li><b>Few trained helpers at birth:</b> only 46% of births have a skilled person there.</li><li><b>Missed vaccines:</b> 31% of children aged 12 to 23 months have had none.</li><li><b>Disease:</b> malaria, pneumonia and diarrhoea kill babies quickly without treatment.</li><li><b>Dirty water and poor diet:</b> these weaken babies and their mothers.</li><li><b>Distance and cost:</b> many families live far from a clinic or can't afford it.</li></ul>
+<div data-chart="imrt"></div>
+<p>Progress is real. The rate for under-fives has almost halved since 2003. But UN Goal 3 aims for no more than 25 deaths of under-fives per 1,000 births by 2030. Nigeria is at 110, so it will not get there in time.</p>
+</section>
+
+<section class="ch" id="malaria" data-view="9.2,8.3,6.25" data-theme="mal" data-label="Share of children under 5 with malaria, 2021 survey">
+<h2>Malaria</h2>
+<div class="tags"><button class="tag" data-spec="7.2.2">7.2.2 Malaria</button></div>
+<p>Malaria is caused by a parasite and spread by mosquitoes that bite mostly at night. Nigeria has about <b>27% of the world's cases</b> and <b>31% of its deaths</b>, more than any other country. Most who die are under five.</p>
+<h3>The challenges it creates</h3>
+<ul><li>Sick children miss school, and sick adults can't work or farm.</li><li>Families spend their savings on medicine.</li><li>Hospitals fill up in the rainy season, when mosquitoes breed.</li></ul>
+<h3>Tackling it locally</h3>
+<ul><li><b>Bed nets:</b> 59% of homes have a net treated with insecticide. But only 36% of people slept under one the night before the survey, because homes have too few nets, or people find them hot.</li><li><b>Medicine in the rainy season:</b> health workers go door to door giving preventive tablets to under-fives.</li><li><b>Vaccine:</b> the R21 vaccine started in Kebbi and Bayelsa states in December 2024. By April 2026 over one million children in four states had received at least one dose.</li></ul>
+
+<h3>Tackling it globally</h3>
+<p>The World Health Organization sets targets and approves vaccines. The Global Fund and Gavi collect money from richer countries to pay for nets, tests and vaccines. When that funding is cut, progress slows.</p>
+<div class="stats"><div><b>42% to 22%</b><span>fall in children testing positive for malaria between 2010 and 2021</span></div></div></section>
+
+<section class="ch" id="hiv" data-view="9.2,8.3,6.25" data-theme="plain" data-label="Nigeria">
+<h2>HIV</h2>
+<div class="tags"><button class="tag" data-spec="7.2.2">7.2.2 HIV</button></div>
+<p>HIV is a virus that attacks the immune system. It is passed on through unprotected sex, infected blood, and from mother to baby. Without treatment it leads to AIDS. With daily tablets people can live a long, healthy life and don't pass it on.</p>
+<div data-chart="hiv"></div>
+<h3>The challenges it creates</h3>
+<ul><li>It hits adults of working age, so families lose income and children lose parents.</li><li>Fear and <dfn>stigma</dfn> stop people from getting tested. In 2025, 1 in 5 people with HIV in Nigeria didn't know they had it.</li><li>Treatment is for life, so clinics need a steady supply of medicine and money.</li></ul>
+<h3>What is being done</h3>
+<p>Nigeria's HIV agency offers free tests and treatment, much of it paid for by the Global Fund and the United States. Of people who know they have HIV, 98% are now on treatment. The UN target is called <b>95-95-95</b>: 95% of people with HIV know it, 95% of those are treated, and in 95% of those the virus is under control.</p>
+<p>In Nigeria the figures for 2025 were 80, 98 and 94. So the weak point is testing, not treatment.</p></section>
+
+<section class="ch" id="approaches" data-view="11.4,8.8,6.75" data-theme="u5" data-label="Kadawawa is in Jigawa State, in the North West" data-pins="kadawawa">
+<h2>Top-down or bottom-up?</h2>
+<div class="tags"><button class="tag" data-spec="7.2.2">7.2.2 Approaches and progress</button></div>
+<div class="two"><div><h4>Top-down</h4><p>Governments or international bodies plan it and pay for it. Example: the malaria vaccine programme, organised nationally with doses from Gavi. It can reach millions, but it may miss remote villages or ignore local views.</p></div><div><h4>Bottom-up</h4><p>It starts with what a community needs, and local people help to run it. It is cheaper and more likely to last, but it is small and hard to copy everywhere.</p></div></div>
+<h3>Bottom-up example: Kadawawa village</h3>
+<p>Kadawawa is a remote farming community in Jigawa State. In 2011 trained women health workers moved in to live there, two at a time. They ran a health post day and night and visited women at home.</p>
+<div class="stats"><div><b>1.5 to 8</b><span>monthly visits to the health post per 100 people, before and after</span></div><div><b>43 to 105</b><span>births with a skilled helper, compared with the year before</span></div><div><b>None</b><span>reported deaths of mothers or newborns for three years, up to May 2014</span></div></div>
+<p>It worked because the women lived in the village, were trusted and were there at night. But many villages have no health worker willing to stay, and the wages still have to come from the state.</p>
+<h3>How is progress measured?</h3>
+<p>Household surveys every few years track figures such as infant mortality, vaccines and school attendance. The results are compared with the UN's Sustainable Development Goals, which run until 2030.</p>
+<div class="two"><div><h4>Getting better</h4><ul><li>Under-five deaths: 201 per 1,000 in 2003, down to 110</li><li>AIDS deaths: down 60% since 2010</li><li>Malaria in children: almost halved from 2010 to 2021</li></ul></div><div><h4>Still a problem</h4><ul><li>Deaths in the first month of life have hardly changed since 1990</li><li>The North West is far behind the South West</li><li>Homes with a treated net: down from 69% in 2015 to 59%</li></ul></div></div>
+<details class="think"><summary>Think: are bottom-up projects always better?</summary><div>They often fit local needs better, as in Kadawawa. But a village can't invent a vaccine or pay for HIV medicine for a whole country. The two work best together: national supplies and money, delivered by local people who are trusted.</div></details></section>
+
+<section class="ch" id="review" data-view="9.2,8.3,6.25" data-theme="u5" data-label="Under-five deaths per 1,000 births">
+<h2>Check what you know</h2>
+<div class="tags"><button class="tag" data-spec="7.1.1">7.1.1</button><button class="tag" data-spec="7.2.1">7.2.1</button><button class="tag" data-spec="7.2.2">7.2.2</button></div>
+<p>These practice questions are written in the style of the exam. They are not from past papers.</p>
+<div class="q"><b class="mk">4 marks</b>Describe the pattern of under-five deaths shown on the map of Nigeria.<details class="more"><summary>What to include</summary><p>General pattern: higher in the north, lower in the south. Evidence: 140 in the North West and 127 in the North East, but 42 in the South West. Exception: North Central, at 65, is lower than the South East, at 70.</p></details></div>
+<div class="q"><b class="mk">6 marks</b>Explain why many girls in one country in sub-Saharan Africa do not complete their education.<details class="more"><summary>What to include</summary><p>Name Nigeria. Develop two or three reasons: poverty and the cost of uniforms, early marriage, housework, unsafe journeys and attacks on schools in the north. Link each one to its result, such as "so she has to leave before the end of primary school".</p></details></div>
+<div class="q"><b class="mk">8 marks</b>"Bottom-up approaches are the best way to improve health in sub-Saharan Africa." How far do you agree?<details class="more"><summary>What to include</summary><p>For: Kadawawa's health workers, higher visits and births with a skilled helper, trust, low cost. Against: the vaccine programme has reached over a million children, and HIV medicine needs national and global funding. Judge whether one is better or whether they depend on each other.</p></details></div>
+<h3>How confident are you?</h3><p>Your ratings also appear in My checklist on this device.</p><div id="rag"></div>
+<p><a href="../index.html#exam">Go to past exam questions</a> · <a href="../index.html#cards">Go to flashcards</a></p>
+<details class="more"><summary>Key terms</summary><ul id="gloss"></ul></details></section>
+</main><div class="mapcol"><div id="map" role="region" aria-label="Map"></div><div class="mapkey" id="mapkey" hidden></div><div class="maplabel" id="maplabel"></div></div></div>
+<footer><h2>Sources</h2><ul><li>Health, fertility and mortality: <a href="https://dhsprogram.com/pubs/pdf/SR294/SR294.pdf">Nigeria Demographic and Health Survey 2023–24</a> and its <a href="https://dhsprogram.com/pubs/pdf/PR157/PR157.pdf">key indicators report</a>. National rates cover the five years before the survey; zone rates cover ten years</li>
+<li>Birth and death rates: <a href="https://en.wikipedia.org/wiki/Demographics_of_Nigeria">UN estimates</a>. Life expectancy, infant mortality and age structure: <a href="https://data.worldbank.org/country/nigeria">World Bank</a></li>
+<li>Child labour: <a href="https://www.ilo.org/publications/nigeria-child-labour-survey-2022">Nigeria Child Labour Survey 2022</a>, <a href="https://www.thecable.ng/nbs-24-6m-children-in-child-labour-cross-river-yobe-top-chart">summary</a></li>
+<li>Education: <a href="https://www.unicef.org/nigeria/press-releases/nigeria-fcdo-unicefs-girls-education-programme-sends-additional-15-million-girls">UNICEF on the Girls' Education Project</a>, <a href="https://www.unicef.org/nigeria/education">out-of-school children</a></li>
+<li>Refugees: <a href="https://www.thisdaylive.com/2026/08/31/nigerias-refugee-crisis-deepens-as-426000-flee-to-niger-cameroon-chad/">UNHCR figures, June and July 2026, via ThisDay</a></li>
+<li>Malaria: <a href="https://dhsprogram.com/pubs/pdf/MIS41/MIS41.pdf">Nigeria Malaria Indicator Survey 2021</a>, <a href="https://afro.who.int/countries/nigeria/news/nigerias-multi-pronged-malaria-elimination-approach-gains-momentum">WHO Nigeria</a>, <a href="https://radionigerialagos.gov.ng/over-1-million-nigerian-children-vaccinated-against-malaria-as-nphcda-expands-programme-to-four-states/">vaccine figures, April 2026</a></li>
+<li>HIV: <a href="https://allafrica.com/stories/202611240097.html">National Agency for the Control of AIDS, November 2026</a>. Kadawawa: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4356278">Global Health: Science and Practice</a></li></ul><p>Maps: Natural Earth (public domain); contains modified Copernicus Sentinel data. Photo credits are under each picture. Other case studies: <a href="nottingham.html">Nottingham</a> · <a href="rio.html">Rio de Janeiro</a>.</p></footer>
+<div class="boardnav"><button id="prev" type="button">Back</button><button id="next" type="button">Next</button></div>
+<div id="pop" role="status" hidden></div>
+<script src="vendor/leaflet.js"></script>
+<script>
+window.STORY={start:[9.2,8.3,5.5],focus:['NGA'],nigeria:true,
+pins:{lagos:{n:'Lagos',at:[6.45,3.39],t:"Nigeria's largest city.",d:'bottom'},abuja:{n:'Abuja',at:[9.06,7.49],t:'The capital since 1991.',d:'right'},kano:{n:'Kano',at:[12.0,8.52],t:'Largest city in the north.',d:'right'},sokoto:{n:'Sokoto',at:[13.06,5.24],t:'',d:'left'},katsina:{n:'Katsina',at:[12.99,7.6],t:'',d:'top'},zamfara:{n:'Zamfara',at:[12.17,6.66],t:'',d:'bottom'},bauchi:{n:'Bauchi',at:[10.31,9.84],t:'',d:'right'},nigerst:{n:'Niger State',at:[9.6,6.0],t:'',d:'bottom'},kadawawa:{n:'Kadawawa',at:[12.05,9.6],t:'In Jahun, Jigawa State. Position approximate.',d:'right'}},
+flows:{niger:{n:'278,077 refugees to Niger',a:[12.6,11.9],b:[14.3,11.2],w:7,c:'#a85f00',l:'Niger<br>278,000'},cameroon:{n:'126,320 refugees to Cameroon',a:[11.0,12.7],b:[9.9,14.4],w:5,c:'#a85f00',l:'Cameroon<br>126,000'},chad:{n:'22,051 refugees to Chad',a:[12.4,13.6],b:[13.6,15.6],w:3,c:'#a85f00',l:'Chad<br>22,000'}},
+themes:{zones:{t:'Zones',breaks:[],data:{}},plain:{t:'',breaks:[],data:{}},u5:{t:'Deaths of under-fives per 1,000 births',breaks:[50,75,100,130],data:{'North Central':65,'North East':127,'North West':140,'South East':70,'South South':50,'South West':42}},imr:{t:'Infant deaths per 1,000 births',breaks:[35,45,55,70],data:{'North Central':42,'North East':66,'North West':76,'South East':48,'South South':36,'South West':33}},tfr:{t:'Children per woman',breaks:[3.5,4,4.5,6],data:{'North Central':4.2,'North East':6.1,'North West':5.9,'South East':4.1,'South South':3.3,'South West':3.4}},mal:{t:'% of children with malaria',breaks:[17,18,20,25],data:{'North Central':17.0,'North East':20.1,'North West':29.8,'South East':18.7,'South South':17.8,'South West':16.2},fmt:v=>v+'%'},labour:{t:'Millions of children',breaks:[3.2,3.8,4.4,6],data:{'North Central':3.9,'North East':4.5,'North West':6.4,'South East':3.0,'South South':3.7,'South West':3.2},fmt:v=>v.toFixed(1)+'m'}},
+charts:{"life": {"kind": "bars", "title": "Life expectancy is rising, but Nigeria is still far behind", "sub": "Average years a newborn baby can expect to live. Source: World Bank.", "cat": "Country", "series": ["1990", "2024"], "unit": "", "left": 112, "max": 90, "data": [["Nigeria", 45.7, 54.6], ["Ghana", 55.4, 65.7], ["India", 58.6, 72.2], ["Brazil", 65.9, 76.0], ["United Kingdom", 75.9, 81.4]]}, "imr": {"kind": "bars", "title": "Infant mortality is highest in Nigeria", "sub": "Deaths of babies under one for every 1,000 born alive, 2024. Source: UN estimates from the World Bank.", "cat": "Country", "val": "Infant deaths per 1,000", "left": 112, "max": 80, "hi": ["Nigeria"], "data": [["Nigeria", 69.8], ["Ghana", 27.5], ["India", 23.3], ["Brazil", 12.3], ["United Kingdom", 4.1]]}, "bdr": {"kind": "lines", "title": "Death rates fell long before birth rates", "sub": "Births and deaths in Nigeria each year for every 1,000 people. Source: UN estimates.", "cat": "Year", "series": ["Births", "Deaths"], "max": 55, "ticks": [0, 10, 20, 30, 40, 50], "xt": [1950, 1970, 1990, 2010, 2024], "data": [[1950, 45.8, 27.5], [1960, 46.5, 26.5], [1970, 47.4, 24.2], [1980, 48.3, 19.5], [1990, 44.5, 18.9], [2000, 43.9, 17.4], [2010, 42.1, 14.4], [2020, 33.7, 12.6], [2024, 32.5, 11.6]]}, "pyr": {"ages": ["0–4", "5–9", "10–14", "15–19", "20–24", "25–29", "30–34", "35–39", "40–44", "45–49", "50–54", "55–59", "60–64", "65–69", "70–74", "75–79", "80+"], "sets": [{"name": "Nigeria", "m": [7.36, 6.93, 6.51, 5.71, 4.78, 3.88, 3.24, 2.76, 2.41, 1.99, 1.52, 1.16, 0.88, 0.63, 0.41, 0.24, 0.16], "f": [7.18, 6.74, 6.3, 5.5, 4.61, 3.75, 3.14, 2.69, 2.35, 1.96, 1.52, 1.18, 0.93, 0.69, 0.46, 0.27, 0.18]}, {"name": "United Kingdom", "m": [2.63, 3.0, 3.18, 3.04, 2.96, 3.31, 3.45, 3.27, 3.25, 2.99, 3.23, 3.16, 2.89, 2.53, 2.18, 1.99, 2.19], "f": [2.5, 2.85, 3.03, 2.9, 2.8, 3.13, 3.36, 3.33, 3.33, 3.02, 3.35, 3.43, 3.13, 2.77, 2.46, 2.27, 3.1]}], "kind": "pyramid", "max": 8, "title": "Nigeria's pyramid is wide at the base. The UK's is not", "sub": "Share of the whole population in each age group, 2024. Source: UN estimates from the World Bank."}, "labour": {"kind": "bars", "title": "Child labour is more common in the countryside", "sub": "Share of children aged 5 to 17 in child labour, 2022. Source: Nigeria Child Labour Survey.", "cat": "Area", "val": "Child labour", "unit": "%", "left": 70, "max": 60, "data": [["Rural", 44.8], ["Urban", 30.0]]}, "gep": {"kind": "bars", "title": "Girls' attendance rose from 43% to 70%", "sub": "Girls attending primary school in the six project states. Source: UNICEF.", "cat": "When", "val": "Girls attending", "unit": "%", "left": 100, "max": 100, "hi": ["At the end"], "data": [["At the start", 43], ["At the end", 70]]}, "ref": {"kind": "bars", "title": "Two-thirds of Nigerian refugees nearby are in Niger", "sub": "Nigerian refugees in neighbouring countries, June and July 2026. Source: UNHCR.", "cat": "Country", "val": "Refugees", "left": 85, "max": 320000, "data": [["Niger", 278077], ["Cameroon", 126320], ["Chad", 22051]]}, "imrt": {"kind": "lines", "title": "Fewer children are dying, but progress is uneven", "sub": "Deaths per 1,000 births in Nigeria at each national survey. Source: Demographic and Health Surveys.", "cat": "Survey", "series": ["Under 5", "Under 1"], "max": 220, "ticks": [0, 50, 100, 150, 200], "xt": [1990, 2003, 2013, 2024], "data": [[1990, 193, 87], [2003, 201, 100], [2008, 157, 75], [2013, 128, 69], [2018, 132, 67], [2024, 110, 63]]}, "hiv": {"kind": "bars", "title": "New infections and deaths have at least halved", "sub": "People in Nigeria each year. Source: National Agency for the Control of AIDS.", "cat": "", "series": ["2010", "2025"], "left": 112, "max": 155000, "data": [["New infections", 130000, 64000], ["AIDS deaths", 80000, 32000]]}},
+terms:{'social development':"How far people's health, education, equality and rights are improving.",'continuum':'A gradual scale from one end to the other, with no sharp divisions.','development gap':'The difference in living standards between the richest and poorest countries.','death rate':'Deaths each year for every 1,000 people.','birth rate':'Births each year for every 1,000 people.','population pyramid':'A graph that shows the share of males and females in each age group.','life expectancy':'The average number of years a newborn baby can expect to live.','child labour':"Work that is dangerous for children, harms their health or keeps them from school.",'refugee':'A person who has fled their country because of war or persecution.','asylum seeker':'A person who has asked another country for protection and is waiting for a decision.','internally displaced':'Forced to leave home but still living in the same country.','infant mortality':'Deaths of babies under one year old for every 1,000 live births.','stigma':'Unfair shame or blame that others put on a person because of something about them, such as an illness.'},
+rag:[['t7|0','Measuring social development: gender and health'],['t7|1','Challenges facing sub-Saharan Africa'],['t7|2','Health issues: infant mortality and disease'],['t7|3','Responses: aid, education and empowering women']],spec:{"7.1.1": "How is social development measured? You need gender and health as measures, the continuum of social development, and how evidence shows the changing development gap.", "7.2.1": "What challenges face social development in sub-Saharan Africa and South Asia? You need birth and death rates, population pyramids, child labour, primary and girls' education, and refugees and asylum seekers, with action at local, national and global scale.", "7.2.2": "What are the health care issues in sub-Saharan Africa? You need reasons for high infant mortality, the challenges of HIV and malaria, action at local and global scale, top-down and bottom-up approaches, and how progress is measured."}};
+</script>
+<script src="story.js"></script>
+</body>
+</html>
